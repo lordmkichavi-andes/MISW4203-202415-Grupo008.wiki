@@ -1,5 +1,3 @@
-# 🚀 **Sprint 1**
-
 ## 📋 **Historias de Usuario asignadas al Sprint 1**
 
 | **ID**  | **Descripción** | **Puntos de Historia** |
