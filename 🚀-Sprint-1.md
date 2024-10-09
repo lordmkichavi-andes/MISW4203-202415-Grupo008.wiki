@@ -3,7 +3,6 @@
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
 | **HU01** | Crear álbum | x | xxx |
-| **HU02** | Consultar la información detallada del álbum | x |
 | **HU03** | Consultar catálogo de álbumes | x|
 
 ---
@@ -21,7 +20,6 @@
 ## 👥 **Asignación de Historias**
 
 - **HU01**: zzz
-- **HU02**: yyy
 - **HU03**: xxx
 
 ---
