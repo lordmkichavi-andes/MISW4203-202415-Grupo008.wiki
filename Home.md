@@ -25,8 +25,8 @@
 
 ## 🎨 **Diseño de UX/UI**
 
-- Herramienta utilizada: **Por margarita**.
-- Enlace al prototipo navegable: [**Por margarita**](###).
+- Herramienta utilizada: **xxxx a**.
+- Enlace al prototipo navegable: [** xxxxxxx **](###).
 
 ---
 
