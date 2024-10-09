@@ -8,14 +8,6 @@
 
 ---
 
-## 🎯 **Objetivos del Sprint**
-
-1. **Crear álbum (HU01)**: El usuario podrá crear un nuevo álbum, ingresando los datos necesarios (nombre, artista, género, etc.).
-2. **Consultar la información detallada del álbum (HU02)**: Los usuarios podrán acceder a la vista de detalles de cualquier álbum.
-3. **Consultar catálogo de álbumes (HU03)**: Implementar la vista de catálogo con todos los álbumes disponibles.
-
----
-
 ## 🛠 **Tareas Principales**
 
 - **HU01**: 
