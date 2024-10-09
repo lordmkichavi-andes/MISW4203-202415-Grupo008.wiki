@@ -2,12 +2,16 @@
 
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
+| **HU02** | Consultar la información detallada del álbum | x |
 | **HU04** | Asociar tracks con un álbum | x |
 | **HU05** | Comentar álbum | x |
 
 ---
 
 ## 🛠 **Tareas Principales**
+
+- **HU02**: 
+  - xxxxxx
 
 - **HU04**: 
   - xxxxxx
@@ -19,6 +23,7 @@
 
 ## 👥 **Asignación de Historias**
 
+- **HU02**: zzz
 - **HU04**: zzz
 - **HU05**: yyy
 
