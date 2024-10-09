@@ -1,6 +1,6 @@
 # 🚀 **Sprint 1**
 
-## 📋 **Historias de Usuario Asignadas a Sprint 1**
+## 📋 **Historias de Usuario asignadas al Sprint 1**
 
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
@@ -31,7 +31,7 @@
 
 ---
 
-## 👥 **Asignación de Tareas**
+## 👥 **Asignación de Historias**
 
 - **HU01**: zzz
 - **HU02**: yyy
