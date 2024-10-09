@@ -13,9 +13,6 @@
 - **HU01**: 
   - xxxxxx.
 
-- **HU02**: 
-  - xxxxxx.
-
 - **HU03**: 
   - xxxxxx.
 
