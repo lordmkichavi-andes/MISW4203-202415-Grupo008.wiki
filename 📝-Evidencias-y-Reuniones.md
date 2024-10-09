@@ -1,5 +1,3 @@
-# 📝 **Evidencias y Reuniones (Semana a Semana)**
-
 En esta sección se documentarán las evidencias y los avances del proyecto de manera semanal, desde el lunes 7 de octubre hasta la semana 8.
 
 ---
