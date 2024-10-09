@@ -17,8 +17,8 @@
 
 ## 🗓 **Planificación Inicial**
 
-- **Sprint 1**: HU01, HU02, HU03.
-- **Sprint 2**: HU04, HU05.
+- **Sprint 1**: HU01, HU03.
+- **Sprint 2**: HU02, HU04, HU05.
 - **Sprint 3**: HU11, HU07, HU08.
 
 ---
