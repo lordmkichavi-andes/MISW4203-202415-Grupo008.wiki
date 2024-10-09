@@ -14,10 +14,8 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- Revisión inicial del backlog.
-- Selección de historias de usuario para el Sprint 1.
-- Asignación de tareas y responsabilidades.
-- Definición del flujo de trabajo y herramientas de comunicación.
+- 
+- 
 
 ---
 
@@ -41,9 +39,8 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- Revisión de los avances en las historias de usuario asignadas.
-- Discusión sobre problemas encontrados.
-- Asignación de tareas adicionales si corresponde.
+- 
+- 
 
 ---
 
@@ -67,9 +64,8 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- Revisión del estado del Sprint 1.
-- Preparación para el Sprint 2.
-- Ajustes en el backlog o tareas si es necesario.
+- 
+- 
 
 ---
 
@@ -93,9 +89,8 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- Revisión de los avances del Sprint 2.
-- Discusión sobre los problemas o bloqueos.
-- Planificación de los próximos pasos.
+- 
+- 
 
 ---
 
@@ -119,9 +114,8 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- Cierre del Sprint 2.
-- Revisión de las historias completadas.
-- Preparación para el Sprint 3.
+- 
+- 
 
 ---
 
@@ -145,9 +139,8 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- Inicio del Sprint 3.
-- Revisión de tareas pendientes del sprint anterior.
-- Asignación de nuevas tareas.
+- 
+- 
 
 ---
 
@@ -171,9 +164,8 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- Revisión de los avances del Sprint 3.
-- Planificación para el cierre del sprint.
-- Discusión sobre las pruebas finales.
+- 
+- 
 
 ---
 
@@ -197,9 +189,8 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- Revisión final del proyecto.
-- Últimas pruebas y corrección de errores.
-- Preparación para la entrega final.
+- 
+- 
 
 ---
 
