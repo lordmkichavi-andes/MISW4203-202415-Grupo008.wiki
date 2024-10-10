@@ -11,4 +11,4 @@ Como usuario quiero ver el detalle de un álbum para ampliar la información sob
 ---
 
 ## **Mockups**
-- [ ] TODO: Incluir enlaces o capturas de los mockups relacionados.
+- [ ] TODO: 
