@@ -10,7 +10,7 @@
 | **HU04** | Asociar tracks con un álbum | x | Sprint 2 |
 | **HU05** | Comentar álbum | x | Sprint 2 |
 | **HU11** | Agregar álbum a coleccionista | x | Sprint 3 |
-| [HU07](HU07-‐-Crear-albúm) | Crear albúm | x | Sprint 3 |
+| [HU07](HU07-‐-Crear-albúm) | Crear albúm | x | Sprint 1 |
 | **HU08** | Consultar el listado de artistas | x | Sprint 3 |
 
 ---
