@@ -10,7 +10,7 @@
 | **HU04** | Asociar tracks con un álbum | x | Sprint 2 |
 | **HU05** | Comentar álbum | x | Sprint 2 |
 | **HU11** | Agregar álbum a coleccionista | x | Sprint 3 |
-| [HU07] | Crear albúm | x | Sprint 3 |
+| [HU07]https://github.com/lordmkichavi-andes/MISW4203-202415-GrupoXYZ/wiki/HU07-%E2%80%90-Crear-alb%C3%BAm | Crear albúm | x | Sprint 3 |
 | **HU08** | Consultar el listado de artistas | x | Sprint 3 |
 
 ---
