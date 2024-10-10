@@ -7,7 +7,8 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 - [ ] **El sistema debe:**
   - [ ] El usuario debe poder desplazarse a través del listado de coleccionistas de manera continua, a través del scroll.
   - [ ] El listado de coleccionistas debe cargarse de forma rápida y eficiente, incluso en conexiones lentas.
-  - [ ] el listado del coleccionistas debe mostrarse ordenados por nombre del coleccionista.
+  - [ ] El listado del coleccionistas debe mostrarse ordenados por nombre del coleccionista.
+  - [ ] En caso de que ocurra un error de carga, el sistema debe mostrar un mensaje de error claro con la opción de reintentar la carga.
 
 ---
 
