@@ -1,0 +1,14 @@
+## **Descripción**
+Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.
+
+---
+
+## **Criterios de aceptación**
+- [ ] **El catálogo de álbumes debe:**
+  - [ ] TODO
+  - [ ] TODO
+
+---
+
+## **Mockups**
+- [ ] TODO:
