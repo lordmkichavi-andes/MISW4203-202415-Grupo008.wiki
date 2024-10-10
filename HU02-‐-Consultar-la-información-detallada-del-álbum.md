@@ -23,4 +23,4 @@ Como usuario quiero ver el detalle de un álbum para ampliar la información sob
 ## **Mockups**
 - [ ] Detalle del albúm: 
     
-                  ![image](https://github.com/user-attachments/assets/4cb28b56-8aa8-4d8b-8bc5-0812f91668d4)
+ ![image](https://github.com/user-attachments/assets/4cb28b56-8aa8-4d8b-8bc5-0812f91668d4)
