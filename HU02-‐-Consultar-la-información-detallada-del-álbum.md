@@ -1,5 +1,3 @@
-# **HU02 - Consultar la información detallada del álbum**
-
 ## **Descripción**
 Como usuario quiero ver el detalle de un álbum para ampliar la información sobre él.
 
