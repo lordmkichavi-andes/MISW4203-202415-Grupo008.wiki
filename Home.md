@@ -4,7 +4,7 @@
 
 | **ID**  | **Descripción** | **Puntos de Historia** | **Sprint Asignado** |
 |:-------:|:----------------|:----------------------:|:-------------------:|
-| **HU01** | Crear álbum | x | Sprint 1 |
+| [**HU01**](HU01-‐-Consultar-catálogo-de-álbumes) | Consultar catálogo de álbumes | x | Sprint 1 |
 | **HU02** | Consultar la información detallada del álbum | x | Sprint 1 |
 | **HU03** | Consultar catálogo de álbumes | x | Sprint 1 |
 | **HU04** | Asociar tracks con un álbum | x | Sprint 2 |
