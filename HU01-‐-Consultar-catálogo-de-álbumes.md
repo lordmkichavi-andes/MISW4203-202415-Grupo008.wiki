@@ -13,6 +13,6 @@ Como usuario visitante quiero navegar el catálogo de los álbumes para escoger 
 ---
 
 ## **Mockups**
-- [ ] albunes: 
+- [ ] Catálogo de albunes: 
 ![image](https://github.com/user-attachments/assets/439403e7-cc9b-4661-acc2-0d723fae4c64)
 
