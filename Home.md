@@ -22,7 +22,7 @@
 - **Sprint 1**:
   - HU01, HU03.
   - #### Documentación:
-    - [**Cálculo de Velocidad del equipo**](https://uniandes-my.sharepoint.com/:x:/r/personal/jm_blancor1_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B323EECBB-3167-43DB-8CEF-17CAF458823F%7D&file=Sprint1CalculoVelocidadE.xlsx&action=default&mobileredirect=true)
+    - [**Cálculo de Velocidad del equipo**](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/EbvsPjJnMdtDjO8XyvRYgj8B5SdWkmn0Frk9UlxMPz0JGQ?e=Tzs8mx)
 - **Sprint 2**: HU02, HU04, HU05.
 - **Sprint 3**: HU11, HU07, HU08.
 
