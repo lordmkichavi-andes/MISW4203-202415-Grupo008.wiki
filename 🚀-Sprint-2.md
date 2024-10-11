@@ -2,9 +2,10 @@
 
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
-| **HU02** | Consultar la información detallada del álbum | x |
-| **HU04** | Asociar tracks con un álbum | x |
-| **HU05** | Comentar álbum | x |
+| [**HU02**] | Consultar la información detallada del álbum | x |
+| [**HU04**] | Consultar la información detallada del artista | x | 
+| [**HU05**](HU05-‐-Consultar-el-listado-de-Coleccionistas) | Consultar el listado de Coleccionistas| x |
+
 
 ---
 
