@@ -22,5 +22,5 @@ Como usuario visitante quiero ver el detalle de un artista para ampliar la infor
 
 - Detalle de artista:
 
-[Image](https://github.com/user-attachments/assets/fd246986-4163-44f1-a390-8801addf6d80)
+![Image](https://github.com/user-attachments/assets/fd246986-4163-44f1-a390-8801addf6d80)
 
