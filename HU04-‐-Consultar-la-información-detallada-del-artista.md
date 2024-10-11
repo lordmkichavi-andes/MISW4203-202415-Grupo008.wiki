@@ -24,3 +24,7 @@ Como usuario visitante quiero ver el detalle de un artista para ampliar la infor
 
 ![Image](https://github.com/user-attachments/assets/252d73d7-0949-4487-a770-bfc18c22a3c8)
 
+- Error al cargar al artista:
+
+![Image](https://github.com/user-attachments/assets/2275ac0f-9437-4bf3-bbd6-541595d020c9)
+
