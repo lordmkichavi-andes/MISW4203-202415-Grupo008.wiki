@@ -15,5 +15,5 @@ Como usuario visitante quiero navegar el catálogo de los álbumes para escoger 
 ## **Mockups**
 - Catálogo de álbunes: 
 
-![image](<img width="250" alt="Captura de pantalla 2024-10-11 a la(s) 10 11 48 a  m" src="https://github.com/user-attachments/assets/a6acf0c8-0e59-4e4d-b63c-e49e3c4e1eea">)
+![image]()
 
