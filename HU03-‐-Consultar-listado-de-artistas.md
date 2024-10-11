@@ -10,6 +10,7 @@ Como usuario visitante quiero ver el listado de artistas para escoger los que m�
   - [ ] En caso de un fallo de carga del catálogo, el sistema debe mostrar un mensaje de error claro con la opción de reintentar la carga.
   - [ ] El catálogo debe mostrar un listado, organizado por nombre de artista
   - [ ] Cuando el usuario ingresa a la opción de consultar catálogo de artistas y no hay información para mostrar debe mostar el siguiente mensaje: "Ups, no se encontraron artistas".
+  - [ ] Cuando el usuario ingresa a la opción listado de artistas, aparecerá el mensaje "Cargando tus artistas de vinilos favoritos" para sincronizar los artistas.
 
 ---
 
