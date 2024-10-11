@@ -5,7 +5,7 @@ Como usuario quiero ver el detalle de un álbum para ampliar la información sob
 
 ## **Criterios de aceptación**
 - [ ] **El sistema debe:**
-  - [ ] Al tocar o hacer clic en un álbum, el usuario debe ser redirigido a una pantalla de detalles del álbum, donde se muestre información adicional (descripción, lista de canciones, etc.).
+  - [ ] Al tocar o hacer clic en un álbum, el usuario debe ser redirigido a una pantalla de detalles del álbum, donde se muestre información adicional (descripción, género, etc.).
   - [ ] El usuario debe poder regresar fácilmente al catálogo desde la pantalla de detalles sin perder el punto en el que estaba navegando.
   - [ ] La pantalla de detalles del álbum debe incluir como mínimo:
              Nombre del álbum.
