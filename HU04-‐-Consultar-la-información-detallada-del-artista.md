@@ -8,6 +8,7 @@ Como usuario visitante quiero ver el detalle de un artista para ampliar la infor
   - [ ] Al hacer clic o tocar el nombre o imagen de un artista en el catálogo, el usuario visitante debe ser redirigido a una pantalla de detalles del artista.
   - [ ] La pantalla de detalles del artista debe mostrar la siguiente información:
          Nombre del artista o grupo.
+         Fecha de nacimiento del artista.
          Imagen o fotografía del artista.
          Descripción o biografía del artista.
          Listado de álbumes en los que ha participado el artista (relacionados con la entidad Album).
