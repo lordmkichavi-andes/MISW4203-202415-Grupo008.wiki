@@ -2,7 +2,7 @@
 
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
-| **HU01** | Consultar catálogo de álbumes | x | xxx |
+| [**HU01**](HU01-‐-Consultar-catálogo-de-álbumes) | Consultar catálogo de álbumes | x | xxx |
 | **HU07** | Crear Albúm | x|
 
 ---
