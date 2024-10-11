@@ -20,7 +20,7 @@ Como usuario quiero ver el detalle de un álbum para ampliar la información sob
 
 ---
 
-## **Mockups**
+## **Wireframes**
 - Detalle del álbum: 
     
  ![image](https://github.com/user-attachments/assets/0dc2fa4d-947b-48f4-ba2e-d505a3f6882c)
