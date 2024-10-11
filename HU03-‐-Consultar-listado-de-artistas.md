@@ -28,4 +28,7 @@ Como usuario visitante quiero ver el listado de artistas para escoger los que m√
 
 ![Image](https://github.com/user-attachments/assets/7505a6d7-d383-45c6-a739-3740e6b7cfc6)
 
+- Error cargando artistas:
+
+![Image](https://github.com/user-attachments/assets/48f515ed-1941-4ec4-8906-8a1d867de544)
 
