@@ -3,7 +3,7 @@
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
 | [**HU02**](HU02-‐-Consultar-la-información-detallada-del-álbum) | Consultar la información detallada del álbum | x |
-| [**HU04**] | Consultar la información detallada del artista | x | 
+| [**HU04**](HU04-‐-Consultar-la-información-detallada-del-artista) | Consultar la información detallada del artista | x | 
 | [**HU05**](HU05-‐-Consultar-el-listado-de-Coleccionistas) | Consultar el listado de Coleccionistas| x |
 
 
