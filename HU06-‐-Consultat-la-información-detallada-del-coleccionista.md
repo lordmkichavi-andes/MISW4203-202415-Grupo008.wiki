@@ -12,6 +12,8 @@ Como usuario visitante quiero ver el detalle de un coleccionista para conocer su
         Correo electrónico.
         Listado de artistas favoritos.(Si aplica)
         Listado de álbumes en la colección del coleccionista.(Si aplica)
+  - [ ] El usuario debe poder ver una lista de los artistas asociados al coleccionista en la pantalla de detalles.
+  - [ ] El usuario debe poder ver una lista de los álbumes asociados al coleccionista en la pantalla de detalles.
   - [ ] El usuario debe poder regresar fácilmente al listado de coleccionistas desde la pantalla de detalles utilizando un botón de "Regresar"
   - [ ] En caso de error al cargar los detalles del coleccionista, el sistema debe mostrar un mensaje de error claro con la opción de reintentar.
   
