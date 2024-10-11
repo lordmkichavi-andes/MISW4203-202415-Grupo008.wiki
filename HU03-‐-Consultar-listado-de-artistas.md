@@ -14,5 +14,16 @@ Como usuario visitante quiero ver el listado de artistas para escoger los que m√
 
 ---
 
-## **Mockups**
-- [ ] TODO:
+## **Wireframes**
+- Navegaci√≥n:
+
+![Image](https://github.com/user-attachments/assets/41065f07-2cc0-439f-84e7-cfcb2678a2d5)
+
+
+- Cargando artistas:
+
+![Image](https://github.com/user-attachments/assets/0aaf963a-c067-48d9-98aa-b6ce85903004)
+
+- Listado de artistas:
+
+![Image](https://github.com/user-attachments/assets/8d7e3f38-9378-49c2-9ef3-46139e37a526)
