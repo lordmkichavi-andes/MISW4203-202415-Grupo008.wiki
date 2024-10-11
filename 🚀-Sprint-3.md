@@ -2,7 +2,7 @@
 
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
-| **HU11** | Agregar álbum a coleccionista | x |
+| [**HU03**](HU03-‐-Consultar-listado-de-artistas) | Consultar listado de artistas | x |
 | **HU07** | Consultar la información detallada de un artista | x |
 | **HU08** | Consultar el listado de artistas | x |
 
