@@ -4,7 +4,7 @@
 |:-------:|:----------------|:----------------------:|
 | [**HU03**](HU03-‐-Consultar-listado-de-artistas) | Consultar listado de artistas | x |
 | [**HU06**](HU06-‐-Consultat-la-información-detallada-del-coleccionista) | Consultar la información detallada del Coleccionista | x |
-| **HU08** | Consultar el listado de artistas | x |
+| [**HU08**](HU08-‐-Asociar-tracks-con-un-albúm) | Asociar tracks con un albúm | x |
 
 ---
 
