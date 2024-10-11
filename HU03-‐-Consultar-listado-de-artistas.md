@@ -26,4 +26,6 @@ Como usuario visitante quiero ver el listado de artistas para escoger los que mÃ
 
 - Listado de artistas:
 
-![Image](https://github.com/user-attachments/assets/8d7e3f38-9378-49c2-9ef3-46139e37a526)
+![Image](https://github.com/user-attachments/assets/7505a6d7-d383-45c6-a739-3740e6b7cfc6)
+
+
