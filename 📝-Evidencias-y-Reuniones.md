@@ -36,11 +36,11 @@ Hoy nos reunimos para validar el material adjunto después de que cada uno lo re
 
 ### **Bitácora de Avances**
 
-- **Fecha**: [7 de octubre - 13 de octubre]
-  - **Joyce Blanco**: 
-  - **Margarita Villafañe**: 
-  - **Andrés Rentería**: 
-  - **Javier Fajardo**: 
+- **Fecha**: 7 de octubre - 13 de octubre
+  - **Joyce Blanco**: Análisis de las historias de usuario y creación de tareas en el proyecto de GitHub.
+  - **Margarita Villafañe**: Elaboración del documento de arquitectura y creación de prototipos interactivos.
+  - **Andrés Rentería**: Elaboración de los diagramas de clase y componentes, y despliegue del backend en Heroku.
+  - **Javier Fajardo**: Creación del repositorio y desarrollo de la wiki para asegurar que se cubran todos los requisitos para la entrega. Se entregó todo el 12 de octubre.
 
 ---
 
