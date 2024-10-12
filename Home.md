@@ -31,7 +31,7 @@
 
 ## 🎨 **Diseño de UX/UI**
 
-- Herramienta utilizada: **xxxx a**.
+- Herramienta utilizada: **Figma**.
 - Enlace al prototipo navegable: [** LINK DE FIGMA **](https://www.figma.com/design/LHPjiMR6PoKYuAWbi2r7eM/Vinilos?node-id=0-1&node-type=canvas&t=GWMBEE4ae88TwvN1-0).
 
 ---
