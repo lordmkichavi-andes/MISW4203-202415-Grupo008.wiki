@@ -24,4 +24,6 @@ Como coleccionista quiero agregar un albúm al listado.
 - Formulario habilitado
 <img width="184" alt="Captura de pantalla 2024-10-11 a la(s) 8 47 16 p  m" src="https://github.com/user-attachments/assets/36f5a825-713d-4200-895a-c3907fbd0405">
 
+- Álbum agregado correctamente
+<img width="219" alt="Captura de pantalla 2024-10-11 a la(s) 10 20 49 p  m" src="https://github.com/user-attachments/assets/fe766485-78ba-4f8e-b156-76cf876fd8f3">
 
