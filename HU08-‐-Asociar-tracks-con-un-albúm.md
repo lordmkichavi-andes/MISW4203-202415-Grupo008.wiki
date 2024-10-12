@@ -27,5 +27,22 @@ Como coleccionista quiero agregar tracks a un álbum para actualizar el catálog
 
 ---
 
-## **Mockups**
-- [ ] TODO: 
+## **Wireframes**
+- Búsqueda de álbumes
+<img width="171" alt="Captura de pantalla 2024-10-12 a la(s) 9 30 51 a  m" src="https://github.com/user-attachments/assets/6b7cf9e3-f77b-4db3-91a5-537c9a299b7e">
+
+- Detalle de álbum opción agregar track:
+<img width="171" alt="Captura de pantalla 2024-10-12 a la(s) 9 31 00 a  m" src="https://github.com/user-attachments/assets/c6038d77-2029-46b1-a940-27d64e4c12e0">
+
+- Formulario inicial: Agregar track
+<img width="171" alt="Captura de pantalla 2024-10-12 a la(s) 9 31 07 a  m" src="https://github.com/user-attachments/assets/54fb442f-7cde-4ebc-bd90-182689422d7d">
+
+- Formulario con errores: Agregar track
+<img width="171" alt="Captura de pantalla 2024-10-12 a la(s) 9 31 15 a  m" src="https://github.com/user-attachments/assets/275535eb-aa41-4ead-8ab3-33240405b213">
+
+- Formulario validado:
+<img width="171" alt="Captura de pantalla 2024-10-12 a la(s) 9 31 25 a  m" src="https://github.com/user-attachments/assets/040e04bf-8cfb-4133-8457-c1c440a1a4e6">
+
+- Track agregado exitosamente:
+<img width="171" alt="Captura de pantalla 2024-10-12 a la(s) 9 31 33 a  m" src="https://github.com/user-attachments/assets/a635f381-eff5-49f3-a0b6-17d61fe111d1">
+
