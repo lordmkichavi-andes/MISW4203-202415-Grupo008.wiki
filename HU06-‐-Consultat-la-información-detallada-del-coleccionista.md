@@ -20,5 +20,11 @@ Como usuario visitante quiero ver el detalle de un coleccionista para conocer su
 
 ---
 
-## **Mockups**
-- [ ] TODO: 
+## **Wireframes**
+- Detalle de coleccionista:
+
+![Image](https://github.com/user-attachments/assets/75223afd-bc49-426b-9616-ef28cb2ea64a)
+
+- Error al obtener coleccionista:
+
+![Image](https://github.com/user-attachments/assets/e15255fd-28c4-40f0-8588-aa3cd1829af6)
