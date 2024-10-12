@@ -28,6 +28,7 @@ Hoy nos reunimos para validar el material adjunto después de que cada uno lo re
   - Creación de tareas en el proyecto de GitHub.
 
 - **Javier Fajardo**  
+  - Creación del repositorio.
   - Desarrollo de la wiki para asegurar que se cubran todos los requisitos para la entrega.
 
 
