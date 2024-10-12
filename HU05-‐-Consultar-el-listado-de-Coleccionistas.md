@@ -20,4 +20,5 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 
 - Cargando información
 
-![Image](https://github.com/user-attachments/assets/5fadcd37-3e05-4ab4-9770-73e5bdacb4d9)
+![Image](https://github.com/user-attachments/assets/8af97bb3-ed78-4d61-823d-92bc545269fe)
+
