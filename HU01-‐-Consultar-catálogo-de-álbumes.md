@@ -21,6 +21,7 @@ Como usuario visitante quiero navegar el catálogo de los álbumes para escoger 
 <img width="258" alt="Captura de pantalla 2024-10-12 a la(s) 9 17 53 a  m" src="https://github.com/user-attachments/assets/750dcd5a-af92-46aa-89b1-1e006594db9c">
 
 - Cargando información:
-<img width="258" alt="Captura de pantalla 2024-10-12 a la(s) 9 18 22 a  m" src="https://github.com/user-attachments/assets/0934377f-a059-4bc3-8499-d84326feda05">
+<img width="258" alt="Captura de pantalla 2024-10-12 a la(s) 9 19 09 a  m" src="https://github.com/user-attachments/assets/043c15c7-d5bc-4fe1-9d64-fe1567c10532">
+
 
 
