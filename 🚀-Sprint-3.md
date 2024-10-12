@@ -3,8 +3,8 @@
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
 | [**HU03**](HU03-‐-Consultar-listado-de-artistas) | Consultar listado de artistas | 3 |
-| [**HU06**](HU06-‐-Consultat-la-información-detallada-del-coleccionista) | Consultar la información detallada del Coleccionista | 3 |
-| [**HU08**](HU08-‐-Asociar-tracks-con-un-albúm) | Asociar tracks con un albúm | 5 |
+| [**HU06**](HU06-‐-Consultar-la-información-detallada-del-coleccionista) | Consultar la información detallada del Coleccionista | 3 |
+| [**HU08**](HU08-‐-Asociar-tracks-con-un-álbum) | Asociar tracks con un álbum | 5 |
 
 ---
 
