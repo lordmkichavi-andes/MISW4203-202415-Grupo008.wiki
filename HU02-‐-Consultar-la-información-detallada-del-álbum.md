@@ -22,10 +22,8 @@ Como usuario quiero ver el detalle de un álbum para ampliar la información sob
 
 ## **Wireframes**
 - Detalle del álbum: 
-    
- ![image](https://github.com/user-attachments/assets/0dc2fa4d-947b-48f4-ba2e-d505a3f6882c)
+<img width="231" alt="Captura de pantalla 2024-10-12 a la(s) 9 19 55 a  m" src="https://github.com/user-attachments/assets/f15153ab-3767-444e-b2af-3a8175a530e5">
+
 
 - Error al cargar álbum:
-
- ![image](https://github.com/user-attachments/assets/40440257-766a-4f8f-b3f2-6e9aebd1fa20)
-
+<img width="231" alt="Captura de pantalla 2024-10-12 a la(s) 9 20 02 a  m" src="https://github.com/user-attachments/assets/11bc0cea-c468-48f5-bec1-015565dea0db">
