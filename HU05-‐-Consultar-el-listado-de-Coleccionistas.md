@@ -15,10 +15,9 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 
 ## **Wireframes**
 - Listado de coleccionistas
-
-![Image](https://github.com/user-attachments/assets/8fb53454-a54f-4503-b06e-3ab3ff43f998)
+<img width="190" alt="Captura de pantalla 2024-10-12 a la(s) 9 25 34 a  m" src="https://github.com/user-attachments/assets/775b51c8-844c-4f10-b3ca-b021faa40226">
 
 - Cargando información
+<img width="190" alt="Captura de pantalla 2024-10-12 a la(s) 9 25 29 a  m" src="https://github.com/user-attachments/assets/9040dc7e-59b2-465e-89d6-808ccaf8cb80">
 
-![Image](https://github.com/user-attachments/assets/8af97bb3-ed78-4d61-823d-92bc545269fe)
 
