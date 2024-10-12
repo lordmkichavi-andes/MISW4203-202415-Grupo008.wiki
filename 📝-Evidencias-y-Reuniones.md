@@ -11,9 +11,25 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 
 ### **Acta de la Reunión**
 
-**Resumen de la reunión**:
-- 
-- 
+Hoy nos reunimos para validar el material adjunto después de que cada uno lo revisara. Durante la reunión, redistribuimos las tareas de la siguiente manera:
+
+### Tareas Asignadas
+
+- **Andrés Rentería**  
+  - Elaboración de los diagramas de clase y componentes.
+  - Despliegue del backend en Heroku.
+
+- **Margarita Villafañe**  
+  - Elaboración del documento de arquitectura.
+  - Creación de prototipos interactivos.
+
+- **Joyce Blanco**  
+  - Análisis de las historias de usuario.
+  - Creación de tareas en el proyecto de GitHub.
+
+- **Javier Fajardo**  
+  - Desarrollo de la wiki para asegurar que se cubran todos los requisitos para la entrega.
+
 
 ---
 
