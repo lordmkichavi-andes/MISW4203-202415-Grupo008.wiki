@@ -22,9 +22,8 @@ Como usuario visitante quiero ver el detalle de un coleccionista para conocer su
 
 ## **Wireframes**
 - Detalle de coleccionista:
-
-![Image](https://github.com/user-attachments/assets/75223afd-bc49-426b-9616-ef28cb2ea64a)
+<img width="159" alt="Captura de pantalla 2024-10-12 a la(s) 9 28 28 a  m" src="https://github.com/user-attachments/assets/e8221791-c191-42dc-8fe1-3c9fc48cc45f">
 
 - Error al obtener coleccionista:
+<img width="159" alt="Captura de pantalla 2024-10-12 a la(s) 9 28 37 a  m" src="https://github.com/user-attachments/assets/f7c5d24c-3449-4194-89d5-cfb7a5fb89fe">
 
-![Image](https://github.com/user-attachments/assets/e15255fd-28c4-40f0-8588-aa3cd1829af6)
