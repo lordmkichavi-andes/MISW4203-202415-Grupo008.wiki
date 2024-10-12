@@ -6,7 +6,7 @@ En esta sección se documentarán las evidencias y los avances del proyecto de m
 
 ### **Reunión Semanal**
 
-- **Fecha**: Lunes 7 de octubre
+- **Fecha**: Lunes 7 de octubre, 8:00 PM
 - **Participantes**: Joyce Blanco, Margarita Villafañe, Andrés Rentería, Javier Fajardo
 
 ### **Acta de la Reunión**
