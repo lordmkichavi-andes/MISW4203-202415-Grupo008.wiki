@@ -11,5 +11,17 @@ Como coleccionista quiero agregar un albúm al listado.
 
 ---
 
-## **Mockups**
-- [ ] TODO: 
+## **Wireframes**
+- Agregar nuevo álbum:
+<img width="186" alt="Captura de pantalla 2024-10-11 a la(s) 8 46 48 p  m" src="https://github.com/user-attachments/assets/e86b7e7c-573e-47a6-9480-07c077632a85">
+
+- Formulario nuevo álbum:
+<img width="184" alt="Captura de pantalla 2024-10-11 a la(s) 8 47 04 p  m" src="https://github.com/user-attachments/assets/438e53e6-b320-4fab-81f4-200fe9615f76">
+
+- Formulario con errores:
+<img width="184" alt="Captura de pantalla 2024-10-11 a la(s) 8 47 11 p  m" src="https://github.com/user-attachments/assets/fa7902d4-7c12-456c-abd6-3f58a17b369c">
+
+- Formulario habilitado
+<img width="184" alt="Captura de pantalla 2024-10-11 a la(s) 8 47 16 p  m" src="https://github.com/user-attachments/assets/36f5a825-713d-4200-895a-c3907fbd0405">
+
+
