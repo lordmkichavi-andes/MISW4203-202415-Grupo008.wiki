@@ -2,30 +2,36 @@
 
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
-| [**HU01**](HU01-‐-Consultar-catálogo-de-álbumes) | Consultar catálogo de álbumes | x | xxx |
-| [**HU07**](HU07-‐-Crear-albúm) | Crear Albúm | x|
+| [**HU01**](HU01-‐-Consultar-catálogo-de-álbumes) | Consultar catálogo de álbumes | 5 |
+| [**HU07**](HU07-‐-Crear-albúm) | Crear Albúm | 5 |
 
 ---
 
 ## 🛠 **Tareas Principales**
 
 - **HU01**: 
-  - xxxxxx.
+  - Implementar la interfaz para listar álbumes.
+  - Consumir el endpoint de la API para obtener el catálogo de álbumes.
+  - Implementar la lógica de búsqueda y filtrado en el catálogo.
+  - Gestionar errores de red y mostrar mensajes adecuados al usuario.
 
 - **HU07**: 
-  - xxxxxx.
+  - Diseñar el formulario de creación de álbum con los campos necesarios.
+  - Implementar validación de los datos ingresados (nombre, artista, año, etc.).
+  - Consumir el endpoint de la API para enviar los datos del nuevo álbum (POST).
+  - Mostrar mensajes de éxito o error según la respuesta de la API.
 
 ---
 
 ## 👥 **Asignación de Historias**
 
-- **HU01**: zzz
-- **HU07**: xxx
+- **HU01**: Margarita Villafañe
+- **HU07**: Joyce Blanco
 
 ---
 
 ## 📅 **Fechas Importantes**
 
-- **Inicio del Sprint**: Fecha de inicio
-- **Revisión del Sprint**: Fecha de revisión
-- **Fin del Sprint**: Fecha de finalización
+- **Inicio del Sprint**: 13/10/2024
+- **Revisión del Sprint**: 19/10/2024
+- **Fin del Sprint**: 20/10/2024
