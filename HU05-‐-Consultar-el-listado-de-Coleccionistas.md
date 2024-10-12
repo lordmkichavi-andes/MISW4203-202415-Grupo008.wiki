@@ -13,5 +13,11 @@ Como usuario visitante quiero consultar el listado de coleccionistas para selecc
 
 ---
 
-## **Mockups**
-- [ ] TODO: 
+## **Wireframes**
+- Listado de coleccionistas
+
+![Image](https://github.com/user-attachments/assets/8fb53454-a54f-4503-b06e-3ab3ff43f998)
+
+- Cargando información
+
+![Image](https://github.com/user-attachments/assets/5fadcd37-3e05-4ab4-9770-73e5bdacb4d9)
