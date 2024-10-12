@@ -21,10 +21,9 @@ Como usuario visitante quiero ver el detalle de un artista para ampliar la infor
 ## **Wireframes**
 
 - Detalle de artista:
-
-![Image](https://github.com/user-attachments/assets/252d73d7-0949-4487-a770-bfc18c22a3c8)
+<img width="214" alt="Captura de pantalla 2024-10-12 a la(s) 9 23 15 a  m" src="https://github.com/user-attachments/assets/9a7c5b8f-f304-43fd-afe5-f08c574620f2">
 
 - Error al cargar al artista:
+<img width="214" alt="Captura de pantalla 2024-10-12 a la(s) 9 23 25 a  m" src="https://github.com/user-attachments/assets/69d23de1-d131-4b6b-aaf0-0c8eacee1942">
 
-![Image](https://github.com/user-attachments/assets/2275ac0f-9437-4bf3-bbd6-541595d020c9)
 
