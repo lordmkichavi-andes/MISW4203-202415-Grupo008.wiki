@@ -15,15 +15,12 @@ Como usuario visitante quiero navegar el catálogo de los álbumes para escoger 
 ## **Wireframes**
 
 - Catálogo de álbumes: 
-
-![Image](https://github.com/user-attachments/assets/3daf1fdb-072c-49f6-b933-09bb6f2550fd)
+<img width="234" alt="Captura de pantalla 2024-10-12 a la(s) 9 17 08 a  m" src="https://github.com/user-attachments/assets/c3de97b4-2a16-400a-99bd-34e53adaeb72">
 
 - No hay álbumes:
-
-![Image](https://github.com/user-attachments/assets/da3cd1d1-46d4-4269-a1a6-cd9db8027d63)
+<img width="258" alt="Captura de pantalla 2024-10-12 a la(s) 9 17 53 a  m" src="https://github.com/user-attachments/assets/750dcd5a-af92-46aa-89b1-1e006594db9c">
 
 - Cargando información:
-
-![Image](https://github.com/user-attachments/assets/95967d7e-41d6-424f-989d-807e2d6c4689)
+<img width="258" alt="Captura de pantalla 2024-10-12 a la(s) 9 18 22 a  m" src="https://github.com/user-attachments/assets/0934377f-a059-4bc3-8499-d84326feda05">
 
 
