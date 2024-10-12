@@ -16,19 +16,16 @@ Como usuario visitante quiero ver el listado de artistas para escoger los que m�
 
 ## **Wireframes**
 - Navegación:
-
-![Image](https://github.com/user-attachments/assets/41065f07-2cc0-439f-84e7-cfcb2678a2d5)
+<img width="233" alt="Captura de pantalla 2024-10-12 a la(s) 9 21 05 a  m" src="https://github.com/user-attachments/assets/9b49a534-f561-47a2-8ed9-eb47f05b5591">
 
 
 - Cargando artistas:
-
-![Image](https://github.com/user-attachments/assets/0aaf963a-c067-48d9-98aa-b6ce85903004)
+<img width="233" alt="Captura de pantalla 2024-10-12 a la(s) 9 21 15 a  m" src="https://github.com/user-attachments/assets/c7504e99-34a5-481e-a60b-4f762342d508">
 
 - Listado de artistas:
-
-![Image](https://github.com/user-attachments/assets/7505a6d7-d383-45c6-a739-3740e6b7cfc6)
+<img width="227" alt="Captura de pantalla 2024-10-12 a la(s) 9 21 26 a  m" src="https://github.com/user-attachments/assets/03e37ef8-4a4e-4e61-8d0a-7e72ad93d9f9">
 
 - Error cargando artistas:
+<img width="257" alt="Captura de pantalla 2024-10-12 a la(s) 9 21 43 a  m" src="https://github.com/user-attachments/assets/10d56ad0-486c-46b3-a5be-01421bd750b4">
 
-![Image](https://github.com/user-attachments/assets/48f515ed-1941-4ec4-8906-8a1d867de544)
 
