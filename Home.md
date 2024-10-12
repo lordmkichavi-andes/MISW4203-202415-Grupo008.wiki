@@ -4,14 +4,14 @@
 
 | **ID**  | **Descripción** | **Puntos de Historia** | **Sprint Asignado** |
 |:-------:|:----------------|:----------------------:|:-------------------:|
-| [**HU01**](HU01-‐-Consultar-catálogo-de-álbumes) | Consultar catálogo de álbumes | x | Sprint 1 |
-| [**HU02**](HU02-‐-Consultar-la-información-detallada-del-álbum) | Consultar la información detallada del álbum | x | Sprint 2 |
-| [**HU03**](HU03-‐-Consultar-listado-de-artistas) | Consultar listado de artistas. | x | Sprint 3 |
-| [**HU04**](HU04-‐-Consultar-la-información-detallada-del-artista) | Consultar la información detallada del artista | x | Sprint 2 |
-| [**HU05**](HU05-‐-Consultar-el-listado-de-Coleccionistas) | Consultar el listado de Coleccionistas | x | Sprint 2 |
-| [**HU06**](HU06-‐-Consultat-la-información-detallada-del-coleccionista) | Consultar la información detallada del coleccionista | x | Sprint 3 |
-| [**HU07**](HU07-‐-Crear-albúm) | Crear albúm | x | Sprint 1 |
-| [**HU08**](HU08-‐-Asociar-tracks-con-un-albúm) | Asociar tracks con un albúm | x | Sprint 3 |
+| [**HU01**](HU01-‐-Consultar-catálogo-de-álbumes) | Consultar catálogo de álbumes | 5 | Sprint 1 |
+| [**HU02**](HU02-‐-Consultar-la-información-detallada-del-álbum) | Consultar la información detallada del álbum | 3 | Sprint 2 |
+| [**HU03**](HU03-‐-Consultar-listado-de-artistas) | Consultar listado de artistas. | 3 | Sprint 3 |
+| [**HU04**](HU04-‐-Consultar-la-información-detallada-del-artista) | Consultar la información detallada del artista | 3 | Sprint 2 |
+| [**HU05**](HU05-‐-Consultar-el-listado-de-Coleccionistas) | Consultar el listado de Coleccionistas | 2 | Sprint 2 |
+| [**HU06**](HU06-‐-Consultat-la-información-detallada-del-coleccionista) | Consultar la información detallada del coleccionista | 3 | Sprint 3 |
+| [**HU07**](HU07-‐-Crear-albúm) | Crear albúm | 5 | Sprint 1 |
+| [**HU08**](HU08-‐-Asociar-tracks-con-un-albúm) | Asociar tracks con un albúm | 5 | Sprint 3 |
 
 
 ---
