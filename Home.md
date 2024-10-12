@@ -32,7 +32,7 @@
 ## 🎨 **Diseño de UX/UI**
 
 - Herramienta utilizada: **xxxx a**.
-- Enlace al prototipo navegable: [** xxxxxxx **](###).
+- Enlace al prototipo navegable: [** LINK DE FIGMA **](https://www.figma.com/proto/LHPjiMR6PoKYuAWbi2r7eM/Vinilos?node-id=5-500&t=GWMBEE4ae88TwvN1-1&starting-point-node-id=5%3A500&show-proto-sidebar=1).
 
 ---
 
