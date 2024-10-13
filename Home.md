@@ -40,4 +40,4 @@
 
 - **Reunión semanal**: Lunes 08:00 p.m. (Hora Colombia, GMT-5).
 - **Herramientas**: Slack y Teams para la comunicación.
-- **Acta de reunión inicial**: [**Ver acta**]().
+- **Acta de reunión inicial**: [**Ver acta**](https://docs.google.com/document/d/1_5Vzie94FU-hsvSRcMWF8i_Ll-uOjIGB/edit?usp=sharing&ouid=114589588904379458673&rtpof=true&sd=true).
