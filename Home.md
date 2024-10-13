@@ -10,7 +10,7 @@
 | [**HU04**](HU04-‐-Consultar-la-información-detallada-del-artista) | Consultar la información detallada del artista | 3 | Sprint 2 |
 | [**HU05**](HU05-‐-Consultar-el-listado-de-Coleccionistas) | Consultar el listado de Coleccionistas | 2 | Sprint 2 |
 | [**HU06**](HU06-‐-Consultar-la-información-detallada-del-coleccionista) | Consultar la información detallada del coleccionista | 3 | Sprint 3 |
-| [**HU07**](HU07-‐-Crear-albúm) | Crear albúm | 5 | Sprint 1 |
+| [**HU07**](HU07-‐-Crear-álbum) | Crear albúm | 5 | Sprint 1 |
 | [**HU08**](HU08-‐-Asociar-tracks-con-un-albúm) | Asociar tracks con un albúm | 5 | Sprint 3 |
 
 
