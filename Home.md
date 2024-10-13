@@ -38,6 +38,6 @@
 
 ## 👥 **Reglas de Trabajo**
 
-- **Reunión semanal**: Por definir (Hora Colombia, GMT-5).
+- **Reunión semanal**: Lunes 08:00 p.m. (Hora Colombia, GMT-5).
 - **Herramientas**: Slack y Teams para la comunicación.
 - **Acta de reunión inicial**: [**Ver acta**]().
