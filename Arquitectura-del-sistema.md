@@ -81,8 +81,7 @@ Este es un diagrama de componentes, que muestra cómo está organizado el sistem
 
 - **Vista de información**
 
-![class-diagram__1_](uploads/2469deffaa2d1ce793e5134bff8d067d/class-diagram__1_.jpeg)
-
+![class-diagram__1_](https://github.com/user-attachments/assets/b04192ed-324e-4e22-81a8-02eae8cf76a2)
 
 Este es un diagrama de clases, que muestra los elementos principales del sistema y cómo se relacionan entre sí. A continuación, se describen los elementos clave del diagrama:
 
@@ -90,8 +89,8 @@ Este es un diagrama de clases, que muestra los elementos principales del sistema
 
 | Notación | Descripción |
 | ------ | ------ |
-|  ![Captura_de_pantalla_2024-10-13_a_la_s__2.56.29_p._m.](uploads/435afac9e0a5f680041c119d1737ade4/Captura_de_pantalla_2024-10-13_a_la_s__2.56.29_p._m..png)  |   Cada clase es un bloque que representa un elemento del sistema, como una persona, una acción o una entidad (como un álbum). Dentro de cada bloque, hay atributos (datos que almacena) y métodos (funciones que puede realizar).  |
-|  ![Captura_de_pantalla_2024-10-13_a_la_s__2.58.47_p._m.](uploads/c03bb92483829c9281d23bb0e412de08/Captura_de_pantalla_2024-10-13_a_la_s__2.58.47_p._m..png) | Esta línea indica una relación de agregación: La agregación es un tipo de relación de asociación más específica que indica una relación "parte-todo" entre dos clases, donde una clase (la "parte") puede existir de manera independiente de la otra (el "todo"). En otras palabras, la agregación muestra que una clase contiene o está compuesta por instancias de otra clase, pero no se considera una relación de dependencia estricta. |
-|  ![Captura_de_pantalla_2024-10-13_a_la_s__3.01.45_p._m.](uploads/3af801b710468aff3fccc9aff9517314/Captura_de_pantalla_2024-10-13_a_la_s__3.01.45_p._m..png) | Esta línea indica una relación de asociación: Una relación de asociación representa una conexión entre dos clases que indica que una clase (llamada "clase que contiene") utiliza o está relacionada de alguna manera con otra clase (llamada "clase objetivo"). Esta relación se suele indicar con una línea que conecta las dos clases.|
+|  <img width="153" alt="Captura de pantalla 2024-10-20 a la(s) 6 16 59 p  m" src="https://github.com/user-attachments/assets/a56d4fe6-51fc-4711-836c-7a9cce614ffb">  |   Cada clase es un bloque que representa un elemento del sistema, como una persona, una acción o una entidad (como un álbum). Dentro de cada bloque, hay atributos (datos que almacena) y métodos (funciones que puede realizar).  |
+|  <img width="86" alt="Captura de pantalla 2024-10-20 a la(s) 6 18 26 p  m" src="https://github.com/user-attachments/assets/edadb634-598b-478a-a2b2-7a4ab0015c1b"> | Esta línea indica una relación de agregación: La agregación es un tipo de relación de asociación más específica que indica una relación "parte-todo" entre dos clases, donde una clase (la "parte") puede existir de manera independiente de la otra (el "todo"). En otras palabras, la agregación muestra que una clase contiene o está compuesta por instancias de otra clase, pero no se considera una relación de dependencia estricta. |
+|  <img width="86" alt="Captura de pantalla 2024-10-20 a la(s) 6 19 47 p  m" src="https://github.com/user-attachments/assets/6f2bda5a-5102-461c-8f51-79ee8b5decb3"> | Esta línea indica herencia: la herencia se utiliza para representar la relación entre una clase base (o clase padre) y una subclase (o clase hija). La notación que se utiliza es:|
 
 
