@@ -11,11 +11,11 @@ El presente documento describe la arquitectura del sistema de software **Vinilos
 |       |      Margarita Isabel Villafañe Porras   |
 |       |      Andrés Rentería  |
 
-##Contexto del problema
+## Contexto del problema
 
 La aplicación **Vinilos** está diseñada para satisfacer las necesidades de los entusiastas de la música que coleccionan álbumes de vinilos. Con la creciente popularidad de los vinilos y el interés en colecciones musicales, existe una necesidad clara de un sistema que permita a los usuarios gestionar, explorar y compartir sus colecciones.
 
-##- **Requerimientos**
+## Requerimientos
 
 1. **Consultar catálogo de álbumes**
    - El sistema debe permitir a los usuarios consultar una lista de álbumes disponibles.
@@ -50,14 +50,14 @@ La aplicación **Vinilos** está diseñada para satisfacer las necesidades de lo
    - El sistema debe permitir agregar, editar o eliminar álbumes de la colección personal.
 
 ------
-##- **Stack tecnológico**
+## Stack tecnológico
 
 1. Frontend (Móvil)
 - **Lenguaje**: Kotlin
 - **Plataforma**: Android (o multiplataforma usando Kotlin Multiplatform)
 
 -----
-##- **Estrategia de Arquitectura**
+## Estrategia de Arquitectura
 
 - **Vista funcional**
 
