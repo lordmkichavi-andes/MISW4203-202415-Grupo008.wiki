@@ -48,24 +48,43 @@ Hoy nos reunimos para validar el material adjunto después de que cada uno lo re
 
 ### **Reunión Semanal**
 
-- **Fecha**: Lunes 14 de octubre
+- **Fecha**: Lunes 14 de octubre, 8:00 PM
 - **Participantes**: Joyce Blanco, Margarita Villafañe, Andrés Rentería, Javier Fajardo
 
 ### **Acta de la Reunión**
 
-**Resumen de la reunión**:
-- 
-- 
+Durante la reunión, se discutieron los siguientes puntos:
+
+- Se revisaron y ajustaron las correcciones propuestas en la wiki.
+- Se revisaron los codelabs y se discutió cómo aplicarlos al proyecto.
+- **Andrés Rentería** entregó los diagramas de clases y componentes que debía de la semana anterior.
+- **Margarita Villafañe** compartió sus prototipos interactivos, que tuvieron buena aceptación. Se establecieron como mockups definitivos basados en el análisis de las historias de usuario realizado por **Joyce Blanco**.
+- **Javier Fajardo** profundizó en lo que había hecho con la wiki, asegurando que todos los requisitos estén cubiertos.
+- **Joyce Blanco** explicó con más detalle el análisis de las historias de usuario y cómo está organizando las tareas en GitHub para el equipo.
+
+### Tareas Asignadas
+
+- **Andrés Rentería**
+  - Ajustes finales en los diagramas de clase y componentes basados en el feedback recibido.
+
+- **Margarita Villafañe**
+  - Prototipos interactivos establecidos como mockups finales tras la validación del análisis de Joyce.
+
+- **Joyce Blanco**
+  - Continuar con el análisis de las historias de usuario y la gestión de tareas en GitHub.
+
+- **Javier Fajardo**
+  - Revisión continua de la wiki para asegurarse de que todo esté alineado con los requerimientos del proyecto.
 
 ---
 
 ### **Bitácora de Avances**
 
-- **Fecha**: [14 de octubre - 20 de octubre]
-  - **Joyce Blanco**: 
-  - **Margarita Villafañe**: 
-  - **Andrés Rentería**: 
-  - **Javier Fajardo**: 
+- **Fecha**: 14 de octubre - 20 de octubre
+  - **Joyce Blanco**: Continuó con el análisis de las historias de usuario y organizó las tareas en GitHub para que estuvieran claramente definidas y asignadas.
+  - **Margarita Villafañe**: Los prototipos interactivos recibieron buena aceptación y se establecieron como los mockups finales del proyecto, basados en el análisis de las historias de usuario.
+  - **Andrés Rentería**: Terminó los diagramas de clase y componentes, haciendo ajustes menores según el feedback discutido en la reunión.
+  - **Javier Fajardo**: Revisión completa de la wiki, asegurando que toda la documentación cumpla con los requisitos necesarios para la entrega.
 
 ---
 
