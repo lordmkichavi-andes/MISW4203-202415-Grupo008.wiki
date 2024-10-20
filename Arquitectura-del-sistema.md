@@ -1,6 +1,6 @@
 El presente documento describe la arquitectura del sistema de software **Vinilos**. Su propósito principal es servir como guía y referencia, proporcionando una visión estructurada del diseño técnico del sistema. Esta aplicación móvil está diseñada para gestionar colecciones de álbumes de vinilos, artistas y coleccionistas.
 
-##- **Información del equipo**
+##Información del equipo
 
 |Proyecto | Vinilos |
 | ------ | ------ |
@@ -11,7 +11,7 @@ El presente documento describe la arquitectura del sistema de software **Vinilos
 |       |      Margarita Isabel Villafañe Porras   |
 |       |      Andrés Rentería  |
 
-##- **Contexto del problema**
+##Contexto del problema
 
 La aplicación **Vinilos** está diseñada para satisfacer las necesidades de los entusiastas de la música que coleccionan álbumes de vinilos. Con la creciente popularidad de los vinilos y el interés en colecciones musicales, existe una necesidad clara de un sistema que permita a los usuarios gestionar, explorar y compartir sus colecciones.
 
