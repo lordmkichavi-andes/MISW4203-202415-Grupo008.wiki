@@ -45,10 +45,6 @@ La aplicación **Vinilos** está diseñada para satisfacer las necesidades de lo
      - Nombre del coleccionista
      - Colección de vinilos pública
 
-7. **Crear y gestionar una colección de vinilos (para coleccionistas)**
-   - Los coleccionistas deben poder crear y gestionar su propia colección de vinilos.
-   - El sistema debe permitir agregar, editar o eliminar álbumes de la colección personal.
-
 ------
 ## Stack tecnológico
 
