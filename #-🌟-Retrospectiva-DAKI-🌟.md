@@ -16,24 +16,111 @@
 
 ---
 
-## ✨ Tablero de Reflexión
+## ✨ Tablero de Reflexión por Participante
 
-| **Participante**        | **D - Dejar de Hacer**                                      | **A - Aumentar**                                       | **K - Continuar**                                      | **I - Iniciar**                                          |
-|-------------------------|-------------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|-----------------------------------------------------------|
-| **Joyce Blanco**        | TODO                                                        | TODO                                                   | TODO                                                   | TODO                                                      |
-| **Margarita Villafañe** | TODO                                                        | TODO                                                   | TODO                                                   | TODO                                                      |
-| **Andrés Rentería**     | TODO                                                        | TODO                                                   | TODO                                                   | TODO                                                      |
-| **Javier Fajardo**      | TODO                                                        | TODO                                                   | TODO                                                   | TODO                                                      |
+### **Joyce Blanco**
+
+#### 🛑 D - Dejar de Hacer
+- **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
+  - TODO: _Agrega aquí las actividades que consideres deben abandonarse o cambiarse._  
+  - Ejemplo: TODO
+
+#### 📈 A - Aumentar
+- **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
+  - TODO: _Agrega aquí lo que te gustaría intensificar o realizar más a menudo._  
+  - Ejemplo: TODO
+
+#### ✅ K - Continuar
+- **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
+  - TODO: _Especifica las prácticas actuales que crees son efectivas y deben mantenerse._  
+  - Ejemplo: TODO
+
+#### 🚀 I - Iniciar
+- **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
+  - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
+  - Ejemplo: TODO
 
 ---
 
-## 🎯 Reflexión Individual y Colectiva
-Para cada columna, cada participante puede añadir sus ideas. Luego, en la discusión grupal, compartimos y organizamos cada punto para identificar temas recurrentes y posibles planes de acción.
+### **Margarita Villafañe**
+
+#### 🛑 D - Dejar de Hacer
+- **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
+  - TODO: _Agrega aquí las actividades que consideres deben abandonarse o cambiarse._  
+  - Ejemplo: TODO
+
+#### 📈 A - Aumentar
+- **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
+  - TODO: _Agrega aquí lo que te gustaría intensificar o realizar más a menudo._  
+  - Ejemplo: TODO
+
+#### ✅ K - Continuar
+- **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
+  - TODO: _Especifica las prácticas actuales que crees son efectivas y deben mantenerse._  
+  - Ejemplo: TODO
+
+#### 🚀 I - Iniciar
+- **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
+  - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
+  - Ejemplo: TODO
+
+---
+
+### **Andrés Rentería**
+
+#### 🛑 D - Dejar de Hacer
+- **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
+  - TODO: _Agrega aquí las actividades que consideres deben abandonarse o cambiarse._  
+  - Ejemplo: TODO
+
+#### 📈 A - Aumentar
+- **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
+  - TODO: _Agrega aquí lo que te gustaría intensificar o realizar más a menudo._  
+  - Ejemplo: TODO
+
+#### ✅ K - Continuar
+- **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
+  - TODO: _Especifica las prácticas actuales que crees son efectivas y deben mantenerse._  
+  - Ejemplo: TODO
+
+#### 🚀 I - Iniciar
+- **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
+  - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
+  - Ejemplo: TODO
+
+---
+
+### **Javier Fajardo**
+
+#### 🛑 D - Dejar de Hacer
+- **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
+  - TODO: _Agrega aquí las actividades que consideres deben abandonarse o cambiarse._  
+  - Ejemplo: TODO
+
+#### 📈 A - Aumentar
+- **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
+  - TODO: _Agrega aquí lo que te gustaría intensificar o realizar más a menudo._  
+  - Ejemplo: TODO
+
+#### ✅ K - Continuar
+- **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
+  - TODO: _Especifica las prácticas actuales que crees son efectivas y deben mantenerse._  
+  - Ejemplo: TODO
+
+#### 🚀 I - Iniciar
+- **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
+  - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
+  - Ejemplo: TODO
+
+---
+
+## 🎯 Reflexión Colectiva
+Luego de la reflexión individual, organizaremos los puntos compartidos en cada categoría y discutiremos temas recurrentes y posibles planes de acción. Cada participante podrá presentar sus reflexiones y sumarlas a este espacio de colaboración.
 
 ---
 
 ## 📌 Acciones a Implementar
-Después de la reflexión, establezcamos acciones concretas y responsables para abordar los puntos destacados:
+Después de la reflexión colectiva, establezcamos acciones concretas y responsables para abordar los puntos destacados:
 
 | **Acción**                   | **Responsable**     | **Fecha de inicio** | **Fecha límite**  | **Estatus** |
 |------------------------------|---------------------|----------------------|--------------------|-------------|
