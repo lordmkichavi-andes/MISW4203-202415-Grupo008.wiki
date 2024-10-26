@@ -1,4 +1,3 @@
-# 🌟 Retrospectiva DAKI 🌟
 **Fecha:** TODO  
 **Facilitador:** TODO  
 
