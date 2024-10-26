@@ -41,3 +41,9 @@
 - **Reunión semanal**: Lunes 08:00 p.m. (Hora Colombia, GMT-5).
 - **Herramientas**: Slack y Teams para la comunicación.
 - **Acta de reunión inicial**: [**Ver acta**](https://docs.google.com/document/d/1_5Vzie94FU-hsvSRcMWF8i_Ll-uOjIGB/edit?usp=sharing&ouid=114589588904379458673&rtpof=true&sd=true).
+
+---
+
+## 🔄 **Retrospectiva DAKI**
+
+Detalles de la retrospectiva y los aprendizajes obtenido [**Enlace a la Retrospectiva DAKI**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/wiki/%23-%F0%9F%8C%9F-Retrospectiva-DAKI-%F0%9F%8C%9F).
