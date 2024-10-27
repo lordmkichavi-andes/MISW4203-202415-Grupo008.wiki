@@ -108,15 +108,27 @@
 ---
 
 ## 🎯 Reflexión Colectiva
-Luego de la reflexión individual, organizaremos los puntos compartidos en cada categoría y discutiremos temas recurrentes y posibles planes de acción. Cada participante podrá presentar sus reflexiones y sumarlas a este espacio de colaboración.
+En la reflexión se identificaron áreas clave para mejorar el trabajo en equipo y se establecieron los siguientes temas y acciones:
+
+1. **Gestión del Tiempo**  
+   - Evitar la postergación de tareas y dedicar el tiempo necesario al proyecto.
+
+2. **Comunicación y Enfoque**  
+   - Fomentar la comunicación continua y enfocar las reuniones en avances concretos.
+
+3. **Distribución de Tareas**  
+   - Continuar asignando tareas según las fortalezas y preferencias individuales para optimizar el rendimiento.
+
+4. **Seguimiento y Nuevas Ideas**  
+   - Implementar un sistema de seguimiento estructurado y explorar nuevas ideas de coordinación.
 
 ---
 
 ## 📌 Acciones a Implementar
-Después de la reflexión colectiva, establezcamos acciones concretas y responsables para abordar los puntos destacados:
 
-| **Acción**                   | **Responsable**     | **Fecha de inicio** | **Fecha límite**  | **Estatus** |
-|------------------------------|---------------------|----------------------|--------------------|-------------|
-| TODO                         | TODO                | TODO                 | TODO               | TODO        |
-
----
+| **Acción**                                | **Responsable**           | **Fecha de inicio** | **Fecha límite** | **Estatus** |
+|-------------------------------------------|---------------------------|----------------------|-------------------|-------------|
+| Establecer sistema de seguimiento semanal | Joyce                     | Inmediato            | Permanente        | Pendiente   |
+| Fortalecer comunicación continua          | Andres                    | Inmediato            | Permanente        | Activo      |
+| Mejorar la distribución de tareas         | Margarita                 | Inmediato            | Permanente        | Activo      |
+| Probar nuevas ideas de coordinación       | Javier                    | Inmediato            | Revisión semanal  | En progreso |
