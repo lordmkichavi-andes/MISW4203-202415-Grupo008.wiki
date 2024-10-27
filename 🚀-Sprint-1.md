@@ -38,3 +38,8 @@
 
 ## 🤖 **Revisión de sprint**
 [**APK Sprint 1 - Semana 1**](https://drive.google.com/file/d/1ucd4IhA3IOtjnPBKF1w6z70pvCf-bV1F/view?usp=sharing)
+
+## 🧪 **Estrategia de Pruebas**  
+[**Estrategia de Pruebas - Versión 1.0**]()
+[**Inventario de Casos de Prueba - Versión 1.0**](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/EfiGjKuIJiZElQny020ucnEB3yRr64baafLs7CYVZFSqWQ?e=7AKea5)
+
