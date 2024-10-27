@@ -27,7 +27,7 @@
 [**Sprint 2**](🚀-Sprint-2) 
   - HU02, HU04, HU05.
 
-##**Sprint 3**: 
+[**Sprint 3**](🚀-Sprint-3) 
   - HU03, HU06, HU08.
 
 ---
