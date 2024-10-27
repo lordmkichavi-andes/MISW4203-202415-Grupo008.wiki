@@ -22,7 +22,7 @@
 #### 🛑 D - Dejar de Hacer
 - **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
   - TODO: _Agrega aquí las actividades que consideres deben abandonarse o cambiarse._  
-  - No priorizar mis tareas de mayor a menor complejidad y llevarlas a cabo según su prioridad.
+  - Mejorar la priorización de tareas de mayor a menor complejidad y llevarlas a cabo según su prioridad.
 
 #### 📈 A - Aumentar
 - **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
