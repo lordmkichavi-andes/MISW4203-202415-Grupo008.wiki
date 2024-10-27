@@ -93,23 +93,26 @@ Durante la reunión, se discutieron los siguientes puntos:
 ### **Reunión Semanal**
 
 - **Fecha**: Lunes 21 de octubre
+- **Hora**: 8:00 pm
 - **Participantes**: Joyce Blanco, Margarita Villafañe, Andrés Rentería, Javier Fajardo
 
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- 
-- 
+- Se revisaron los avances de la semana anterior y se definieron las prioridades para esta semana.
+- Se discutió el progreso de la implementación de la página inicial de login y de la vista inicial de vinilos.
+- Se asignaron responsabilidades para la documentación y pruebas de la aplicación, incluyendo escenarios específicos para la funcionalidad de vinilos.
+- Se revisaron los diagramas de arquitectura actualizados y se evaluaron los próximos pasos para la creación de una APK del proyecto Vinylos.
 
 ---
 
 ### **Bitácora de Avances**
 
 - **Fecha**: [21 de octubre - 27 de octubre]
-  - **Joyce Blanco**: 
-  - **Margarita Villafañe**: 
-  - **Andrés Rentería**: 
-  - **Javier Fajardo**: 
+  - **Joyce Blanco**: Colaboró en la creación del documento de pruebas para los escenarios de prueba de vinilos. Participó en la revisión de los avances del login y de la vista inicial junto con el equipo.
+  - **Margarita Villafañe**: Trabajó en la documentación de escenarios de prueba junto con Joyce y participó en la revisión grupal de las funcionalidades implementadas.
+  - **Andrés Rentería**: Actualizó los diagramas de arquitectura, incluyendo los de clases, paquete y componentes. Contribuyó en la investigación para crear una APK del proyecto Vinilos.
+  - **Javier Fajardo**: Creó la rama principal con la vista inicial de vinilos y preparó una prueba e2e de ejemplo. Implementó la página inicial de login, adecuó las tecnologías utilizadas y realizó una demostración grupal de los avances.
 
 ---
 
