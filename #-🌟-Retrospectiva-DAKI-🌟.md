@@ -1,5 +1,4 @@
-**Fecha:** TODO  
-**Facilitador:** TODO  
+**Fecha:** 27/10/2024  
 
 ---
 
@@ -93,24 +92,20 @@
 ### **Javier Fajardo**
 
 #### 🛑 D - Dejar de Hacer
-- **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
-  - TODO: _Agrega aquí las actividades que consideres deben abandonarse o cambiarse._  
-  - Ejemplo: TODO
+- **Qué dejar:**  
+  - Evitar prácticas que no nos permitan dedicar el tiempo necesario al proyecto.
 
 #### 📈 A - Aumentar
-- **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
-  - TODO: _Agrega aquí lo que te gustaría intensificar o realizar más a menudo._  
-  - Ejemplo: TODO
+- **Qué aumentar:**  
+  - Dediquemos más tiempo y enfoque a las reuniones para mejorar el seguimiento.
 
 #### ✅ K - Continuar
-- **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
-  - TODO: _Especifica las prácticas actuales que crees son efectivas y deben mantenerse._  
-  - Ejemplo: TODO
+- **Qué continuar:**  
+  - Mantengamos la buena comunicación y el ambiente positivo en el equipo.
 
 #### 🚀 I - Iniciar
-- **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
-  - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
-  - Ejemplo: TODO
+- **Qué iniciar:**  
+  - Probemos nuevas ideas para mejorar la coordinación y motivación.
 
 ---
 
