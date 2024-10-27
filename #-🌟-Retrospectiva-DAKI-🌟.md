@@ -69,23 +69,19 @@
 
 #### 🛑 D - Dejar de Hacer
 - **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
-  - TODO: _Agrega aquí las actividades que consideres deben abandonarse o cambiarse._  
-  - Ejemplo: TODO
+  - Postergar desarrollos y dejarlo todo para el final.
 
 #### 📈 A - Aumentar
 - **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
-  - TODO: _Agrega aquí lo que te gustaría intensificar o realizar más a menudo._  
-  - Ejemplo: TODO
+  - Comunicación activa con nuestros compañeros, no esperar a las reuniones para informar los avances.
 
 #### ✅ K - Continuar
 - **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
-  - TODO: _Especifica las prácticas actuales que crees son efectivas y deben mantenerse._  
-  - Ejemplo: TODO
+  - La distribución apropiada de las tareas, aprovechando los conocimientos y gustos de cada uno de los compañeros, lo cual nos permite ahorrar tiempo y ser más eficaces.
 
 #### 🚀 I - Iniciar
 - **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
-  - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
-  - Ejemplo: TODO
+  - A hacer seguimineot de las actividades que estamos realizando
 
 ---
 
