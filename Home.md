@@ -19,12 +19,14 @@
 
 ## 🗓 **Planificación Inicial**
 
-- **Sprint 1**:
+##**Sprint 1**: []
   - HU01, HU07.
   - #### Documentación:
     - [**Cálculo de Velocidad del equipo**](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/EbvsPjJnMdtDjO8XyvRYgj8B5SdWkmn0Frk9UlxMPz0JGQ?e=Tzs8mx)
-- **Sprint 2**: HU02, HU04, HU05.
-- **Sprint 3**: HU03, HU06, HU08.
+##**Sprint 2**: 
+  - HU02, HU04, HU05.
+##**Sprint 3**: 
+  - HU03, HU06, HU08.
 
 ---
 
