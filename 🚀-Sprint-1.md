@@ -35,3 +35,6 @@
 - **Inicio del Sprint**: 13/10/2024
 - **Revisión del Sprint**: 19/10/2024
 - **Fin del Sprint**: 20/10/2024
+
+## 📅 **Revisión de sprint**
+[**APK Sprint 1 - Semana 1**](https://drive.google.com/file/d/1ucd4IhA3IOtjnPBKF1w6z70pvCf-bV1F/view?usp=sharing)
