@@ -21,23 +21,19 @@
 
 #### 🛑 D - Dejar de Hacer
 - **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
-  - TODO: _Agrega aquí las actividades que consideres deben abandonarse o cambiarse._  
   - Mejorar la priorización de tareas de mayor a menor complejidad y llevarlas a cabo según su prioridad.
 
 #### 📈 A - Aumentar
 - **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
-  - TODO: _Agrega aquí lo que te gustaría intensificar o realizar más a menudo._  
   - Aumentar la documentación en las reuniones para no perder seguimiento.
   - Fomentar la retroalimentación continua, no solo en retrospectivas.  
 
 #### ✅ K - Continuar
 - **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
-  - TODO: _Especifica las prácticas actuales que crees son efectivas y deben mantenerse._  
   - Realizando las reuniones del lunes para validar como se abordaran los punto de la semana y asignación de tareas.
   - Mantener la comunicación abierta y asertiva entre los miembros del equipo.
 
 #### 🚀 I - Iniciar
-- **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
   - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
   - Implementar un checklist por cada entrega para asegurar el cumplimiento de las tareas.
 
