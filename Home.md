@@ -60,9 +60,12 @@ Detalles de la retrospectiva y los aprendizajes obtenido [**Enlace a la Retrospe
 
 Para compilar y ejecutar esta aplicación de manera local, asegúrate de tener instalado:
 
-- **Android Studio**: versión recomendada 4.2 o superior.
-- **Java Development Kit (JDK)**: versión 11 o superior.
+- **Android Studio**: versión recomendada 4.2 o superior. versión usada **2024.1.2** (Koala Feature Drop).
+  
+- **Java Development Kit (JDK)**: versión 11 o superior. versión usada **23.0.1**.
+
 - **Gradle**: El proyecto incluye un archivo `gradle-wrapper`, por lo que no es necesario instalar Gradle manualmente.
+
 
 ### 2. Configuración Inicial
 
