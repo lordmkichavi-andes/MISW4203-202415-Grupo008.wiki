@@ -97,20 +97,37 @@ Para compilar y ejecutar esta aplicación de manera local, asegúrate de tener i
 
 ---
 
-## 🔍 **Pruebas Automatizadas**
+## 🔍 **Pruebas Automatizadas - Ejecución Específica de Pruebas E2E**
 
-Para ejecutar las pruebas automatizadas:
+Este proyecto incluye pruebas de extremo a extremo (E2E) para verificar el correcto funcionamiento de las funcionalidades clave en la aplicación. Estas pruebas están diseñadas para simular la interacción del usuario en dos flujos principales.
 
-1. **Configura el entorno de pruebas**: Asegúrate de que el entorno cumple con los requisitos mencionados anteriormente.
+### Clases de Prueba y Métodos
 
-2. **Ejecuta las pruebas**:
+1. **AddAlbumScreenE2E**
 
-   - En Android Studio, navega al menú de pruebas y selecciona la opción para ejecutar todas las pruebas.
-   - Alternativamente, puedes ejecutar las pruebas desde la terminal con el siguiente comando:
-     ```bash
-     ./gradlew test
-     ```
+   Esta clase de prueba verifica la funcionalidad de la pantalla para agregar un álbum en el perfil de usuario "Coleccionista".
 
-Los resultados de las pruebas aparecerán en la consola o en la ventana de resultados de pruebas de Android Studio.
+   - **Métodos principales**:
+     - `testAddAlbumSuccessfullyAsCollector`: Valida que un coleccionista puede agregar un álbum con todos los datos completos y correctos.
+     - `testAlbumAdditionFailsWithIncompleteFields`: Asegura que el botón "Agregar" esté deshabilitado si hay campos incompletos, evitando la adición de álbumes con datos insuficientes.
+
+2. **GetAlbumesScreenE2E**
+
+   Esta clase de prueba evalúa la visualización del catálogo de álbumes para el perfil de usuario "Visitante".
+
+   - **Métodos principales**:
+     - `testAlbumCatalogIsDisplayedForVisitorProfile`: Verifica que el catálogo de álbumes se muestre correctamente cuando el perfil de usuario es "Visitante".
+     - `testAlbumLoadingMessageIsDisplayed`: Confirma que se muestra un mensaje de carga mientras se obtienen los datos del catálogo de álbumes.
+
+### Ejecución de Pruebas Individuales
+
+Para ejecutar pruebas específicas en cada clase:
+
+- **Desde Android Studio**:
+  - Abre el archivo de prueba deseado (`AddAlbumScreenE2E.kt` o `GetAlbumesScreenE2E.kt`).
+  - Haz clic derecho sobre el método de prueba que deseas ejecutar y selecciona la opción **Run 'NombreDeLaPrueba'** para ejecutarla individualmente.
+
+> **Nota**: Los resultados de cada prueba, incluyendo el tiempo de ejecución en milisegundos, se mostrarán en la consola de Android Studio. Esto permite analizar el rendimiento de cada flujo de prueba.
 
 ---
+
