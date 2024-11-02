@@ -116,30 +116,47 @@ Durante la reunión, se discutieron los siguientes puntos:
 
 ---
 
-## 🗓 **Semana 4 (28 de octubre - 3 de noviembre)**
+# 🗓 **Semana 4 (28 de octubre - 3 de noviembre)**
 
-### **Reunión Semanal**
+## **Reunión Semanal**
 
-- **Fecha**: Lunes 28 de octubre
+- **Fecha**: Lunes 28 de octubre, 8:00 PM
 - **Participantes**: Joyce Blanco, Margarita Villafañe, Andrés Rentería, Javier Fajardo
 
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- 
-- 
+- Se discutieron las prioridades para el desarrollo de las historias de usuario relacionadas con los álbumes.
+- **Margarita Villafañe** recibió la asignación para comenzar el desarrollo de la historia de usuario de "Listar Álbumes".
+- **Andrés Rentería** fue asignado a la historia de usuario de "Agregar Álbum", y se discutieron los requisitos necesarios para esta funcionalidad.
+- **Joyce Blanco** y **Javier Fajardo** planificaron las pruebas e2e que se llevarán a cabo una vez que Margarita y Andrés avancen en sus respectivas historias de usuario. **Joyce** se centrará en las pruebas de la lista de álbumes y **Javier** en las pruebas de la funcionalidad de adición de nuevos álbumes.
+- Se revisaron las pautas para asegurar la integración y consistencia en el desarrollo de ambas funcionalidades.
+
+### **Tareas Asignadas**
+
+- **Andrés Rentería**  
+  - Iniciar el desarrollo de la funcionalidad de "Agregar Álbum" y enfocarse en la estructura y los campos necesarios.
+
+- **Margarita Villafañe**  
+  - Iniciar el desarrollo de la historia de usuario "Listar Álbumes" y asegurar la correcta visualización de los elementos.
+
+- **Joyce Blanco**  
+  - Planificar las pruebas e2e para la funcionalidad de listado de álbumes en coordinación con el desarrollo de Margarita.
+
+- **Javier Fajardo**  
+  - Planificar las pruebas e2e para la funcionalidad de adición de álbumes en coordinación con el desarrollo de Andrés.
 
 ---
 
-### **Bitácora de Avances**
+## **Bitácora de Avances**
 
-- **Fecha**: [28 de octubre - 3 de noviembre]
-  - **Joyce Blanco**: 
-  - **Margarita Villafañe**: 
-  - **Andrés Rentería**: 
-  - **Javier Fajardo**: 
+- **Fecha**: 28 de octubre - 3 de noviembre
+  - **Joyce Blanco**: Trabajó en la planificación de las pruebas e2e para la funcionalidad de "Listar Álbumes", asegurándose de cubrir los casos necesarios para verificar la visualización y navegación.
+  - **Margarita Villafañe**: Inició el desarrollo de la historia de usuario "Listar Álbumes", configurando la estructura y elementos principales.
+  - **Andrés Rentería**: Comenzó el desarrollo de la funcionalidad de "Agregar Álbum", estableciendo la estructura de los campos y validaciones básicas.
+  - **Javier Fajardo**: Definió los escenarios de prueba e2e para la funcionalidad de "Agregar Álbum", incluyendo los casos de prueba para la adición y validación de datos.
 
----
+-----
 
 ## 🗓 **Semana 5 (4 de noviembre - 10 de noviembre)**
 
