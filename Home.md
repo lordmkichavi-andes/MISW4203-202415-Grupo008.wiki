@@ -56,92 +56,81 @@ Detalles de la retrospectiva y los aprendizajes obtenido [**Enlace a la Retrospe
 
 ## 💻 **Instrucciones para Configuración Local**
 
-### 1. Requisitos del Entorno
+### 📋 Requisitos del Entorno
 
 Para compilar y ejecutar esta aplicación de manera local, asegúrate de tener instalado:
 
-- **Android Studio**: versión recomendada 4.2 o superior. versión usada **2024.1.2** (Koala Feature Drop).
-  
-- **Java Development Kit (JDK)**: versión 11 o superior. versión usada **23.0.1**.
+- **🛠️ Android Studio**: versión recomendada 4.2 o superior.  
+  - **Versión usada**: 2024.1.2 (Koala Feature Drop)
 
-- **Gradle**: El proyecto incluye un archivo `gradle-wrapper`, por lo que no es necesario instalar Gradle manualmente.
+- **☕ Java Development Kit (JDK)**: versión 11 o superior.  
+  - **Versión usada**: 23.0.1
 
+- **⚙️ Gradle**: El proyecto incluye un archivo `gradle-wrapper`, por lo que no es necesario instalar Gradle manualmente.
 
-### 2. Configuración Inicial
+### 📝 Configuración Inicial
 
-1. Clona el repositorio desde GitHub:
+1. **Clona el repositorio**:
+   - Abre la terminal y usa:
+     ```bash
+     git clone https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008.git
+     cd MISW4203-202415-Grupo008
+     ```
 
-   - En tu terminal, utiliza el siguiente comando para descargar el proyecto:
-     `git clone https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008.git`
-
-   - Luego, entra en el directorio del proyecto con:
-     `cd MISW4203-202415-Grupo008`
-
-2. Abre el proyecto en **Android Studio**:
-
-   - Selecciona la opción **Open an existing project** y navega hasta el directorio del proyecto.
+2. **Abre el proyecto en Android Studio**:
+   - En **Android Studio**, selecciona **Open an existing project** y navega hasta el directorio del proyecto.
 
 3. **Sincroniza las dependencias**:
-
    - Android Studio debería detectar automáticamente el archivo `build.gradle` y comenzar la sincronización.
-   - Si se presentan errores de sincronización, asegúrate de que tu versión de Gradle es compatible con la versión de Android Studio instalada.
+   - Si hay errores de sincronización, verifica la compatibilidad de Gradle con tu versión de Android Studio.
 
-### 3. Compilar y Ejecutar la Aplicación
+### ▶️ Compilar y Ejecutar la Aplicación
 
-1. Configura un dispositivo de prueba:
+1. **Configura un dispositivo de prueba**:
+   - Usa un emulador de Android o un dispositivo físico conectado.
 
-   - Puedes utilizar un emulador de Android o un dispositivo físico conectado.
-
-2. Compila y ejecuta la aplicación:
-
-   - En Android Studio, utiliza las opciones del menú para compilar y ejecutar el proyecto.
-
-> La aplicación debería compilarse y desplegarse en el dispositivo seleccionado.
+2. **Ejecuta la aplicación**:
+   - En Android Studio, utiliza el botón de **Run** o presiona `Shift + F10` para compilar y desplegar la aplicación en tu dispositivo.
 
 ---
 
-## 🔍 **Pruebas Automatizadas - Ejecución Específica de Pruebas E2E**
+## 🔍 **Pruebas Automatizadas - Ejecución de Pruebas E2E**
 
-Este proyecto incluye pruebas de extremo a extremo (E2E) para verificar el correcto funcionamiento de las funcionalidades clave en la aplicación. Estas pruebas están diseñadas para simular la interacción del usuario en dos flujos principales.
+El proyecto incluye pruebas de extremo a extremo (E2E) para verificar las funcionalidades clave de la aplicación. Estas pruebas simulan la interacción del usuario en dos flujos principales.
 
-### Clases de Prueba y Métodos
+### 📂 Clases de Prueba
 
-1. **AddAlbumScreenE2E**
+#### 1️⃣ **AddAlbumScreenE2E**
+   - Valida la funcionalidad de la pantalla para agregar un álbum en el perfil "Coleccionista".
+   - **Métodos**:
+     - `testAddAlbumSuccessfullyAsCollector`: Verifica que un coleccionista puede agregar un álbum con todos los datos completos.
+     - `testAlbumAdditionFailsWithIncompleteFields`: Asegura que el botón "Agregar" esté deshabilitado si faltan datos.
 
-   Esta clase de prueba verifica la funcionalidad de la pantalla para agregar un álbum en el perfil de usuario "Coleccionista".
+#### 2️⃣ **GetAlbumCatalogE2ETest**
+   - Evalúa la visualización del catálogo de álbumes para el perfil "Visitante".
+   - **Métodos**:
+     - `testAlbumCatalogIsDisplayedForVisitorProfile`: Verifica que el catálogo se muestra correctamente.
+     - `testAlbumLoadingMessageIsDisplayed`: Confirma que aparece un mensaje de carga mientras se obtienen los datos.
 
-   - **Métodos principales**:
-     - `testAddAlbumSuccessfullyAsCollector`: Valida que un coleccionista puede agregar un álbum con todos los datos completos y correctos.
-     - `testAlbumAdditionFailsWithIncompleteFields`: Asegura que el botón "Agregar" esté deshabilitado si hay campos incompletos, evitando la adición de álbumes con datos insuficientes.
+### 🚀 Ejecución de Pruebas
 
-2. **GetAlbumesScreenE2E**
+#### 🔹 Desde Android Studio:
+   - Abre el archivo de prueba (`AddAlbumScreenE2E.kt` o `GetAlbumCatalogE2ETest.kt`).
+   - Haz clic derecho en el método que deseas ejecutar y selecciona **Run 'NombreDeLaPrueba'**.
 
-   Esta clase de prueba evalúa la visualización del catálogo de álbumes para el perfil de usuario "Visitante".
+#### 🔹 Desde la Terminal:
+   - Ejecuta todas las pruebas de una clase completa con los siguientes comandos:
 
-   - **Métodos principales**:
-     - `testAlbumCatalogIsDisplayedForVisitorProfile`: Verifica que el catálogo de álbumes se muestre correctamente cuando el perfil de usuario es "Visitante".
-     - `testAlbumLoadingMessageIsDisplayed`: Confirma que se muestra un mensaje de carga mientras se obtienen los datos del catálogo de álbumes.
+     - Para **AddAlbumScreenE2E**:
+       ```bash
+       ./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class="co.edu.uniandes.vinilos.AddAlbumScreenE2E"
+       ```
 
-### Ejecución de Pruebas Individuales
+     - Para **GetAlbumCatalogE2ETest**:
+       ```bash
+       ./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class="co.edu.uniandes.vinilos.GetAlbumCatalogE2ETest"
+       ```
 
-Para ejecutar pruebas específicas en cada clase:
-
-- **Desde Android Studio**:
-  - Abre el archivo de prueba deseado (`AddAlbumScreenE2E.kt` o `GetAlbumesScreenE2E.kt`).
-  - Haz clic derecho sobre el método de prueba que deseas ejecutar y selecciona la opción **Run 'NombreDeLaPrueba'** para ejecutarla individualmente.
-
-- **Desde la Terminal**:
-
-   Para ejecutar todas las pruebas de una clase completa, utiliza los siguientes comandos en la terminal:
-
-   - Para ejecutar todas las pruebas en `AddAlbumScreenE2E`, escribe:
-
-     `./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class="co.edu.uniandes.vinilos.AddAlbumScreenE2E"`
-
-   - Para ejecutar todas las pruebas en `GetAlbumesScreenE2E`, escribe:
-
-     `./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class="co.edu.uniandes.vinilos.GetAlbumCatalogE2ETest"`
-
-> **Nota**: Los resultados de cada prueba, incluyendo el tiempo de ejecución en milisegundos, se mostrarán en la consola de Android Studio o en la terminal. Esto permite analizar el rendimiento de cada flujo de prueba.
+> **ℹ️ Nota**: Los resultados de cada prueba, incluyendo el tiempo de ejecución en milisegundos, aparecerán en la consola de Android Studio o en la terminal para facilitar el análisis de rendimiento.
 
 ---
