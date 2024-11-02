@@ -137,7 +137,7 @@ Para ejecutar pruebas específicas en cada clase:
 
    - Para ejecutar todas las pruebas en `GetAlbumesScreenE2E`, escribe:
 
-     `./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class="co.edu.uniandes.vinilos.GetAlbumesScreenE2E"`
+     `./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class="co.edu.uniandes.vinilos.GetAlbumCatalogE2ETest"`
 
 > **Nota**: Los resultados de cada prueba, incluyendo el tiempo de ejecución en milisegundos, se mostrarán en la consola de Android Studio o en la terminal. Esto permite analizar el rendimiento de cada flujo de prueba.
 
