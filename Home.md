@@ -106,7 +106,7 @@ El proyecto incluye pruebas de extremo a extremo (E2E) para verificar las funcio
      - `testAddAlbumSuccessfullyAsCollector`: Verifica que un coleccionista puede agregar un álbum con todos los datos completos.
      - `testAlbumAdditionFailsWithIncompleteFields`: Asegura que el botón "Agregar" esté deshabilitado si faltan datos.
 
-#### 2️⃣ **GetAlbumCatalogE2ETest**
+#### 2️⃣ **GetAlbumCatalogE2E**
    - Evalúa la visualización del catálogo de álbumes para el perfil "Visitante".
    - **Métodos**:
      - `testAlbumCatalogIsDisplayedForVisitorProfile`: Verifica que el catálogo se muestra correctamente.
