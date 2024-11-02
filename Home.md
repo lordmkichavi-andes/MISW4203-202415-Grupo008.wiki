@@ -127,7 +127,18 @@ Para ejecutar pruebas específicas en cada clase:
   - Abre el archivo de prueba deseado (`AddAlbumScreenE2E.kt` o `GetAlbumesScreenE2E.kt`).
   - Haz clic derecho sobre el método de prueba que deseas ejecutar y selecciona la opción **Run 'NombreDeLaPrueba'** para ejecutarla individualmente.
 
-> **Nota**: Los resultados de cada prueba, incluyendo el tiempo de ejecución en milisegundos, se mostrarán en la consola de Android Studio. Esto permite analizar el rendimiento de cada flujo de prueba.
+- **Desde la Terminal**:
+
+   Para ejecutar todas las pruebas de una clase completa, utiliza los siguientes comandos en la terminal:
+
+   - Para ejecutar todas las pruebas en `AddAlbumScreenE2E`, escribe:
+
+     `./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class="co.edu.uniandes.vinilos.AddAlbumScreenE2E"`
+
+   - Para ejecutar todas las pruebas en `GetAlbumesScreenE2E`, escribe:
+
+     `./gradlew connectedAndroidTest -Pandroid.testInstrumentationRunnerArguments.class="co.edu.uniandes.vinilos.GetAlbumesScreenE2E"`
+
+> **Nota**: Los resultados de cada prueba, incluyendo el tiempo de ejecución en milisegundos, se mostrarán en la consola de Android Studio o en la terminal. Esto permite analizar el rendimiento de cada flujo de prueba.
 
 ---
-
