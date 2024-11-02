@@ -116,9 +116,9 @@ Durante la reunión, se discutieron los siguientes puntos:
 
 ---
 
-# 🗓 **Semana 4 (28 de octubre - 3 de noviembre)**
+## 🗓 **Semana 4 (28 de octubre - 3 de noviembre)**
 
-## **Reunión Semanal**
+### **Reunión Semanal**
 
 - **Fecha**: Lunes 28 de octubre, 8:00 PM
 - **Participantes**: Joyce Blanco, Margarita Villafañe, Andrés Rentería, Javier Fajardo
