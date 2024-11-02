@@ -51,3 +51,66 @@
 ## 🔄 **Retrospectiva DAKI**
 
 Detalles de la retrospectiva y los aprendizajes obtenido [**Enlace a la Retrospectiva DAKI**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/wiki/%23-%F0%9F%8C%9F-Retrospectiva-DAKI-%F0%9F%8C%9F).
+
+---
+
+## 💻 **Instrucciones para Configuración Local**
+
+### 1. Requisitos del Entorno
+
+Para compilar y ejecutar esta aplicación de manera local, asegúrate de tener instalado:
+
+- **Android Studio**: versión recomendada 4.2 o superior.
+- **Java Development Kit (JDK)**: versión 11 o superior.
+- **Gradle**: El proyecto incluye un archivo `gradle-wrapper`, por lo que no es necesario instalar Gradle manualmente.
+
+### 2. Configuración Inicial
+
+1. Clona el repositorio desde GitHub:
+
+   - En tu terminal, utiliza el siguiente comando para descargar el proyecto:
+     `git clone https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008.git`
+
+   - Luego, entra en el directorio del proyecto con:
+     `cd MISW4203-202415-Grupo008`
+
+2. Abre el proyecto en **Android Studio**:
+
+   - Selecciona la opción **Open an existing project** y navega hasta el directorio del proyecto.
+
+3. **Sincroniza las dependencias**:
+
+   - Android Studio debería detectar automáticamente el archivo `build.gradle` y comenzar la sincronización.
+   - Si se presentan errores de sincronización, asegúrate de que tu versión de Gradle es compatible con la versión de Android Studio instalada.
+
+### 3. Compilar y Ejecutar la Aplicación
+
+1. Configura un dispositivo de prueba:
+
+   - Puedes utilizar un emulador de Android o un dispositivo físico conectado.
+
+2. Compila y ejecuta la aplicación:
+
+   - En Android Studio, utiliza las opciones del menú para compilar y ejecutar el proyecto.
+
+> La aplicación debería compilarse y desplegarse en el dispositivo seleccionado.
+
+---
+
+## 🔍 **Pruebas Automatizadas**
+
+Para ejecutar las pruebas automatizadas:
+
+1. **Configura el entorno de pruebas**: Asegúrate de que el entorno cumple con los requisitos mencionados anteriormente.
+
+2. **Ejecuta las pruebas**:
+
+   - En Android Studio, navega al menú de pruebas y selecciona la opción para ejecutar todas las pruebas.
+   - Alternativamente, puedes ejecutar las pruebas desde la terminal con el siguiente comando:
+     ```bash
+     ./gradlew test
+     ```
+
+Los resultados de las pruebas aparecerán en la consola o en la ventana de resultados de pruebas de Android Studio.
+
+---
