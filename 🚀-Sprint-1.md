@@ -25,8 +25,8 @@
 
 ## 👥 **Asignación de Historias**
 
-- **HU01**: Margarita Villafañe
-- **HU07**: Joyce Blanco
+- **HU01**: Margarita Villafañe, Joyce Blanco
+- **HU07**: Andres Renteria, Javier Fajardo
 
 ---
 
