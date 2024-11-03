@@ -37,9 +37,9 @@
 - **Fin del Sprint**: 20/10/2024
 
 ## 🤖 **Revisión de sprint**
-- [**Ubicación apk's**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/blob/release/1.0.0/app/apks/app-1.0.1.apk)
+- [**Ubicación apk's**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/blob/1.0.1/app/apks/app-1.0.1.apk)
 - [**APK Sprint 1 - Semana 1**](https://drive.google.com/file/d/1ucd4IhA3IOtjnPBKF1w6z70pvCf-bV1F/view?usp=sharing)
-- [**APK Sprint 1 - Semana 2**](https://drive.google.com/file/d/1lQ27uSmdbakUyIIJg0KalCfArA4-aF_M/view?usp=sharing)
+- [**APK Sprint 1 - Semana 2**](https://drive.google.com/file/d/1lQ27uSmdbakUyIIJg0KalCfArA4-aF_M/view?usp=drive_link)
 
 ## 🧪 **Estrategia de Pruebas**  
 [**Estrategia de Pruebas - Versión 1.0**](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_blancor1_uniandes_edu_co/EYY2GxAbR4BEu-TGpSf99roBDyhWUjAOQ6WoP0x7-HMVlA?e=sx887p)
