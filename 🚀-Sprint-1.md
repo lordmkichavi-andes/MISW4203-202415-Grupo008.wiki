@@ -13,13 +13,13 @@
   - Implementar la interfaz para listar álbumes.
   - Consumir el endpoint de la API para obtener el catálogo de álbumes.
   - Implementar la lógica de búsqueda y filtrado en el catálogo.
-  - Gestionar errores de red y mostrar mensajes adecuados al usuario.
+  - Prueba e2e para validar mensaje de carga Inicial del listado de albumes
 
 - **HU07**: 
   - Diseñar el formulario de creación de álbum con los campos necesarios.
   - Implementar validación de los datos ingresados (nombre, artista, año, etc.).
   - Consumir el endpoint de la API para enviar los datos del nuevo álbum (POST).
-  - Mostrar mensajes de éxito o error según la respuesta de la API.
+  - Prueba e2e para validar funcionalidad para agregar álbum
 
 ---
 
