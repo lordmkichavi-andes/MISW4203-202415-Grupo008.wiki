@@ -33,8 +33,8 @@
 ## 📅 **Fechas Importantes**
 
 - **Inicio del Sprint**: 13/10/2024
-- **Revisión del Sprint**: 19/10/2024
-- **Fin del Sprint**: 20/10/2024
+- **Revisión del Sprint**: 02/11/2024
+- **Fin del Sprint**: 03/11/2024
 
 ## 🤖 **Revisión de sprint**
 - [**Ubicación apk's**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/blob/1.0.1/app/apks/app-1.0.1.apk)
