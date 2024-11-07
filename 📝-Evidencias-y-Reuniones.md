@@ -168,8 +168,30 @@ Durante la reunión, se discutieron los siguientes puntos:
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- 
-- 
+
+- Se realizó una lectura grupal de las actividades del sprint, lo cual resultó en la división de tareas para las historias de usuario. La asignación quedó de la siguiente manera:
+
+  - **HU04**:
+    - Desarrollo: Joyce
+    - Pruebas E2E: Margarita
+
+  - **HU03**:
+    - Desarrollo: Javier
+    - Pruebas E2E: Andrés
+
+  - **HU02**:
+    - Desarrollo y Pruebas E2E: Margarita y Andrés
+
+**Dudas y temas pendientes a resolver en clase**:
+
+1. La retrospectiva es parte de esta iteración, pero se entregará al inicio de la iteración 3 de desarrollo.
+
+2. Reporte de resultados de la estrategia de pruebas en el repositorio, que debe incluir:
+   - Resultados del perfilamiento de la app.
+   - Reporte de errores como issues.
+   - La wiki debe incluir un reporte del perfilamiento de la app.
+
+3. La estrategia de pruebas también debe incluir la descripción del análisis de desempeño, utilizando Firebase.
 
 ---
 
