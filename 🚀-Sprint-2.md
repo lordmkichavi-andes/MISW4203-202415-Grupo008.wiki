@@ -4,7 +4,7 @@
 |:-------:|:----------------|:----------------------:|
 | [**HU02**](HU02-‐-Consultar-la-información-detallada-del-álbum) | Consultar la información detallada del álbum | 3 |
 | [**HU04**](HU04-‐-Consultar-la-información-detallada-del-artista) | Consultar la información detallada del artista | 3 | 
-| [**HU05**](HU05-‐-Consultar-el-listado-de-Coleccionistas) | Consultar el listado de Coleccionistas| 2 |
+| [**HU03**](HU03-‐-Consultar-listado-de-artistas) | Consultar listado de artistas. | 2 |
 
 
 ---
@@ -23,7 +23,7 @@
   - Presentar los datos del artista en un formato amigable en la UI.
   - Implementar la navegación desde el listado de artistas al detalle.
 
-- **HU05**: 
+- **HU03**: 
   - Crear la interfaz para mostrar la lista de coleccionistas.
   - Consumir la API para obtener el listado de coleccionistas.
   - Implementar filtros o búsqueda en la lista de coleccionistas.
