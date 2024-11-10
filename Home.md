@@ -26,6 +26,8 @@
 
 [**Sprint 2**](🚀-Sprint-2) 
   - HU02, HU03, HU04.
+  - #### Documentación:
+    - [**Cálculo de Velocidad del equipo**](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/EWAnZAU2kZFFvXU-qN-Iv4wBviK3_uJVYklUwNC2kubwjw?e=n4caqG)
 
 [**Sprint 3**](🚀-Sprint-3) 
   - HU05, HU06, HU08.
