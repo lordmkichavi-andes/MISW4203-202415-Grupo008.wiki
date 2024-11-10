@@ -47,7 +47,7 @@
 
 ## 🤖 **Revisión de sprint**
 
-- [**APK Sprint 1 - Semana 3 - v0.1.0**]
+- [**APK Sprint 1 - Semana 3 - v1.1.1**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/blob/main/app/apks/app-1.1.1.apk)
 
 
 ## 🧪 **Estrategia de Pruebas**  
