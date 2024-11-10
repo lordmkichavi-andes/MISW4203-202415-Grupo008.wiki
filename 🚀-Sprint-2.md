@@ -33,9 +33,9 @@
 
 ## 👥 **Asignación de Historias**
 
-- **HU02**: Joyce Blanco
-- **HU04**: Javier Fajardo
-- **HU05**: Margarita Villafañe
+- **HU02**: Margarita Villafañe y Andrés Rentería
+- **HU03**: Javier Fajardo
+- **HU04**: Joyce Blanco
 
 ---
 
