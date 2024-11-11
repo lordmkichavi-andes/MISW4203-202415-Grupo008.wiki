@@ -41,20 +41,24 @@
 ### **Margarita Villafañe**
 
 #### 🛑 D - Dejar de Hacer
-- **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
-  - Postergar actividades para evitar posibles retrasos o entregas a última hora
+- **Alternativa:**  
+  - Evitar asumir tareas adicionales cuando ya existen prioridades establecidas para reducir la carga de trabajo innecesaria.
+  - No iniciar nuevas tareas sin cerrar o actualizar las actuales para evitar acumulación y retrasos.
 
 #### 📈 A - Aumentar
-- **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
-  - Documentar constantemente los ajustes realizados en las respectivas documentaciones.
+- **Alternativa:**  
+  - Fomentar la consulta y retroalimentación en documentos importantes, como especificaciones técnicas, antes de implementarlos, asegurando que todos los involucrados estén alineados.
+  - Incrementar la comunicación con los equipos de soporte o cliente para validar que los cambios documentados cumplen con sus expectativas.
 
 #### ✅ K - Continuar
-- **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
-  - Seguir la comunicación efectiva para el desarrollo y distribución de las actividades.
+- **Alternativa:**  
+  - Mantener la organización y priorización semanal de tareas que ayudan a manejar el flujo de trabajo y los tiempos de entrega.
+  - Seguir apoyando el trabajo colaborativo en documentación para que todos los miembros estén informados de los cambios y mejoras.
 
 #### 🚀 I - Iniciar
-- **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
-  - Empezar a utilizar prácticas de agilismo para hacer seguimiento continuo de nuestras actividades.
+- **Alternativa:**  
+  - Probar la creación de una plantilla estandarizada de documentación para agilizar los registros de cambios y aumentar la claridad en los informes de cada sprint.
+  - Implementar una revisión rápida de los documentos clave antes del cierre del sprint para asegurar que la documentación esté completa y alineada con las entregas.
 
 ---
 
@@ -79,20 +83,24 @@
 ### **Javier Fajardo**
 
 #### 🛑 D - Dejar de Hacer
-- **Qué dejar:**  
-  - Evitar prácticas que no nos permitan dedicar el tiempo necesario al proyecto.
+- **Alternativa:**  
+  - Evitar el uso excesivo de comunicaciones informales para decisiones importantes, en lugar de esto, documentar formalmente los acuerdos.
+  - No sobrecargar el tiempo personal en el proyecto, balanceando tareas para mantener la motivación y evitar el agotamiento.
 
 #### 📈 A - Aumentar
-- **Qué aumentar:**  
-  - Dediquemos más tiempo y enfoque a las reuniones para mejorar el seguimiento.
+- **Alternativa:**  
+  - Crear un espacio regular para retroalimentación inmediata en reuniones breves, que permita ajustar el rumbo de manera ágil.
+  - Aumentar el enfoque en la documentación de tareas para que el estado de cada desarrollo esté siempre accesible para el equipo y las partes interesadas.
 
 #### ✅ K - Continuar
-- **Qué continuar:**  
-  - Mantengamos la buena comunicación y el ambiente positivo en el equipo.
+- **Alternativa:**  
+  - Seguir fomentando reuniones que se centren en el avance de tareas claves, reforzando la puntualidad y el enfoque en cada sesión.
+  - Mantener la práctica de resolver dudas en equipo, promoviendo un ambiente de apoyo y colaboración.
 
 #### 🚀 I - Iniciar
-- **Qué iniciar:**  
-  - Probemos nuevas ideas para mejorar la coordinación y motivación.
+- **Alternativa:**  
+  - Explorar el uso de herramientas o formatos para definir objetivos específicos en cada reunión y facilitar el seguimiento de cada tema tratado.
+  - Implementar un sistema de “check-in” al inicio de la semana para alinear objetivos y prioridades, asegurando que cada miembro esté enfocado en las tareas más importantes.
 
 ---
 
