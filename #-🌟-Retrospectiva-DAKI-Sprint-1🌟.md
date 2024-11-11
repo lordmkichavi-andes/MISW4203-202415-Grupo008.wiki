@@ -66,16 +66,14 @@
 
 #### 📈 A - Aumentar
 - **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
-  - Comunicación activa con nuestros compañeros, no esperar a las reuniones para informar los avances.
+  - Comunicación sobre los desarrollos, esto significa, informar más seguido sobre el estado de lso desarrollos.
 
 #### ✅ K - Continuar
 - **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
-  - La distribución apropiada de las tareas, aprovechando los conocimientos y gustos de cada uno de los compañeros, lo cual nos permite ahorrar tiempo y ser más eficaces.
-
+  - Fomentando las buenas prácticas de desarrollo y la revisión minusciosa de los PR's socializados por los compañeros.
 #### 🚀 I - Iniciar
 - **Descripción de nuevas iniciativas o prácticas que deberíamos probar:**  
-  - A hacer seguimiento de las actividades que estamos realizando
-
+  - Actualizar el tablero de tareas de acorde al estado actual del desarrollo de las tareas.
 ---
 
 ### **Javier Fajardo**
