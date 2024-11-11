@@ -53,5 +53,5 @@
 ## 🔄 **Retrospectiva DAKI**
 
 Detalles de la retrospectiva y los aprendizajes obtenido [**Enlace a la Retrospectiva DAKI**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/wiki/%23-%F0%9F%8C%9F-Retrospectiva-DAKI-%F0%9F%8C%9F).
- - [**Enlace a la Retrospectiva DAKI Sprint 1**]
+ - [**Enlace a la Retrospectiva DAKI Sprint 1**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/wiki/%23-%F0%9F%8C%9F-Retrospectiva-DAKI-Sprint-1%F0%9F%8C%9F)
 
