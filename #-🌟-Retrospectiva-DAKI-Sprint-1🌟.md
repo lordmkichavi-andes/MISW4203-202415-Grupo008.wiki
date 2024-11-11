@@ -21,21 +21,20 @@
 
 #### 🛑 D - Dejar de Hacer
 - **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
-  - Mejorar la priorización de tareas de mayor a menor complejidad y llevarlas a cabo según su prioridad.
+  - No dar un mayor contexto de la mejoras implementadas en la aplicación.
 
 #### 📈 A - Aumentar
 - **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
-  - Aumentar la documentación en las reuniones para no perder seguimiento.
-  - Fomentar la retroalimentación continua, no solo en retrospectivas.  
+   - Fomentar la retroalimentación continua de las mejores implementadas en la aplicación.  
 
 #### ✅ K - Continuar
 - **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
   - Realizando las reuniones del lunes para validar como se abordaran los punto de la semana y asignación de tareas.
-  - Mantener la comunicación abierta y asertiva entre los miembros del equipo.
+  
 
 #### 🚀 I - Iniciar
   - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
-  - Implementar un checklist por cada entrega para asegurar el cumplimiento de las tareas.
+  - Seguimiento continuo de las tareas asignadas a los miembros del equipo.
 
 ---
 
