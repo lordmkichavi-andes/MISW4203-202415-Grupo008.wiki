@@ -46,3 +46,6 @@
 
 [**Inventario de Casos de Prueba - Versión 1.0**](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/EfiGjKuIJiZElQny020ucnEB3yRr64baafLs7CYVZFSqWQ?e=7AKea5)
 
+[🌟 Retrospectiva DAKI Sprint 1 🌟](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/wiki/%23-%F0%9F%8C%9F-Retrospectiva-DAKI-Sprint-1%F0%9F%8C%9F)
+
+
