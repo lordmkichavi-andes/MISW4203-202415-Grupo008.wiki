@@ -198,10 +198,10 @@ Durante la reunión, se discutieron los siguientes puntos:
 ### **Bitácora de Avances**
 
 - **Fecha**: [4 de noviembre - 10 de noviembre]
-  - **Joyce Blanco**: 
-  - **Margarita Villafañe**: 
-  - **Andrés Rentería**: 
-  - **Javier Fajardo**: 
+  - **Joyce Blanco**: Avance documentación estrategia de pruebas para el perfilamiento.
+  - **Margarita Villafañe**: Avance pruebas e2e HU02
+  - **Andrés Rentería**: Entrega desarrollo HU02
+  - **Javier Fajardo**: Avance desarrollo HU03 y revisión implementación caché.
 
 ---
 
@@ -215,8 +215,21 @@ Durante la reunión, se discutieron los siguientes puntos:
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- 
-- 
+- Se discutieron las prioridades de esta semana y los puntos importantes los cuales se distribuyeron por cada integrante del grupo
+
+### **Tareas Asignadas**
+
+- **Andrés Rentería**  
+  - Planificar las pruebas e2e para la funcionalidad de listado de artistas en coordinación con el desarrollo de Javier.
+
+- **Margarita Villafañe**  
+  - Planificar las pruebas e2e para la funcionalidad de detalle de artista en coordinación con el desarrollo de Joyce.
+
+- **Joyce Blanco**  
+  - Iniciar el desarrollo de la historia de usuario "Consultar la información detallada del artista" y asegurar la correcta visualización delos elementos.
+
+- **Javier Fajardo**  
+  - Iniciar el desarrollo de la historia de usuario "Consultar Listado de Artistas" y asegurar la correcta visualización delos elementos.
 
 ---
 
