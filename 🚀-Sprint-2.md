@@ -48,7 +48,7 @@
 ## 🤖 **Revisión de sprint**
 
 - [**APK Sprint 2 - Semana 5 - v1.1.1**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/blob/main/app/apks/app-1.1.1.apk)
-- [**APK Sprint 2 - Semana 6 - v2.0.1**]()
+- [**APK Sprint 2 - Semana 6 - v2.0.1**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/blob/2.0.1/app/apks/app-2.0.1.apk)
 
 - [**Documento de perfilamiento**](https://uniandes-my.sharepoint.com/:w:/g/personal/af_renteria2_uniandes_edu_co/EXAcA-rq3wVMpySwDuvIvOwBnud97PRuevPSJ_B_5h7HgA?e=vRGfKJ)
 
