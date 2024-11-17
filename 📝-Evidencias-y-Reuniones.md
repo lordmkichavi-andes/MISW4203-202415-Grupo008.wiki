@@ -236,10 +236,10 @@ Durante la reunión, se discutieron los siguientes puntos:
 ### **Bitácora de Avances**
 
 - **Fecha**: [11 de noviembre - 17 de noviembre]
-  - **Joyce Blanco**: 
-  - **Margarita Villafañe**: 
-  - **Andrés Rentería**: 
-  - **Javier Fajardo**: 
+  - **Joyce Blanco**: Culminó el desarrollo de la historia de usuario "Consultar la información detallada del artista", implementando y validando la correcta visualización de todos los elementos requeridos en diferentes dispositivos.
+  - **Margarita Villafañe**: Finalizó la planificación y revisión de las pruebas e2e para la funcionalidad de detalle de artista, asegurando su alineación con las especificaciones del desarrollo de Joyce.
+  - **Andrés Rentería**: Completó la planificación de las pruebas e2e para la funcionalidad de listado de artistas y verificó su adecuación en colaboración con Javier, dejando listas las pruebas para ser ejecutadas.
+  - **Javier Fajardo**: Terminó el desarrollo de la historia de usuario "Consultar Listado de Artistas", asegurando que la visualización de los elementos se implementó correctamente y fue probada en múltiples dispositivos.
 
 ---
 
