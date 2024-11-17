@@ -52,10 +52,32 @@
 
 - [**Documento de perfilamiento**](https://uniandes-my.sharepoint.com/:w:/g/personal/af_renteria2_uniandes_edu_co/EXAcA-rq3wVMpySwDuvIvOwBnud97PRuevPSJ_B_5h7HgA?e=vRGfKJ)
 
-
-
 ## 🧪 **Estrategia de Pruebas**  
 [**Estrategia de Pruebas y Análisis de Capacidad - Versión 2.0**](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_blancor1_uniandes_edu_co/EYY2GxAbR4BEu-TGpSf99roBDyhWUjAOQ6WoP0x7-HMVlA?e=sx887p)
 
 [**Inventario de Casos de Prueba - Versión 2.0**](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/EfiGjKuIJiZElQny020ucnEB3yRr64baafLs7CYVZFSqWQ?e=7AKea5)
 
+# **⚡ Micro-Optimizaciones en el Proyecto Vinilos**
+
+El proyecto **Vinilos** implementa diversas micro-optimizaciones en su código para garantizar un funcionamiento más eficiente. A continuación, se presentan las principales optimizaciones.
+
+---
+
+## **🚀 Manejo Reactivo del Estado**
+- Se emplean **`StateFlow`** y **`collectAsStateWithLifecycle`** en clases relacionadas con la UI para observar y manejar los estados de forma reactiva, como en los `ViewModel` y pantallas como `ArtistListScreen` y `ArtistDetailScreen`.
+
+---
+
+## **⏳ Uso de Corutinas**
+- Las llamadas a la API desde clases como `AlbumRepository` y `ArtistRepository` utilizan **corutinas** de Kotlin para realizar operaciones asincrónicas.
+- Los métodos como `loadAlbums()` y `loadArtists()` dentro de los `ViewModel` están suspendidos, garantizando el manejo no bloqueante de datos.
+
+---
+
+## **💾 Estrategias de Caché**
+- Se implementan estrategias de caché en clases como `AlbumProviderAPI` y `ArtistProviderAPI`, almacenando datos temporalmente para reducir la dependencia de llamadas repetitivas a la API.
+
+---
+
+## **📑 Lazy Loading en Listas**
+- Componentes como **LazyColumn** son utilizados en las pantallas `ArtistListScreen` y `GetAlbumesScreen` para cargar elementos de forma diferida, minimizando el uso de memoria y mejorando el rendimiento.
