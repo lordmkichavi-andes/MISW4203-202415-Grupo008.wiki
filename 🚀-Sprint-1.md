@@ -53,3 +53,17 @@
 El equipo logró culminar con éxito las historias de usuario asignadas gracias a una comunicación constante y una buena gestión de tiempos. Se identificó la importancia de fortalecer la documentación y realizar revisiones de calidad más frecuentes para optimizar el proceso de desarrollo en futuros sprints. La colaboración y enfoque conjunto fueron clave para superar los desafíos y asegurar un producto funcional y de calidad.
 
 
+## 📉 **Burndown Chart de la Iteración 1**
+
+La gráfica muestra el progreso del sprint, comparando las horas restantes reales con una línea de referencia de velocidad ideal. El objetivo es visualizar cómo se completaron las tareas a lo largo del sprint y comparar el avance real con el esperado para asegurar un ritmo constante.
+
+![Burndown Chart de la Iteración 1 - Sprint 2](![output (4)](https://github.com/user-attachments/assets/1c2752cc-23ee-4307-974b-e41825f3f3ea))
+
+🔵 **Horas Restantes**: Representan las horas de trabajo pendientes después de cada tarea.
+
+🟢 **Línea de Referencia Ideal**: Indica cómo deberían reducirse las horas restantes para completar el sprint de manera uniforme.
+
+⚠️ **Línea de Completado**: Marca el punto en el que todas las horas deberían haber sido agotadas.
+
+
+
