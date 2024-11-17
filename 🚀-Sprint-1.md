@@ -57,7 +57,7 @@ El equipo logró culminar con éxito las historias de usuario asignadas gracias 
 
 La gráfica muestra el progreso del sprint, comparando las horas restantes reales con una línea de referencia de velocidad ideal. El objetivo es visualizar cómo se completaron las tareas a lo largo del sprint y comparar el avance real con el esperado para asegurar un ritmo constante.
 
-![Burndown Chart de la Iteración 1](![output (4)](https://github.com/user-attachments/assets/1c2752cc-23ee-4307-974b-e41825f3f3ea))
+![Burndown Chart de la Iteración 1](https://github.com/user-attachments/assets/1c2752cc-23ee-4307-974b-e41825f3f3ea)
 
 🔵 **Horas Restantes**: Representan las horas de trabajo pendientes después de cada tarea.
 
