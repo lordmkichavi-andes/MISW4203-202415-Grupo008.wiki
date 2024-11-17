@@ -48,4 +48,8 @@
 
 [🌟 Retrospectiva DAKI Sprint 1 🌟](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/wiki/%23-%F0%9F%8C%9F-Retrospectiva-DAKI-Sprint-1%F0%9F%8C%9F)
 
+## 💭 **Reflexión del Sprint 1**
+
+El equipo logró culminar con éxito las historias de usuario asignadas gracias a una comunicación constante y una buena gestión de tiempos. Se identificó la importancia de fortalecer la documentación y realizar revisiones de calidad más frecuentes para optimizar el proceso de desarrollo en futuros sprints. La colaboración y enfoque conjunto fueron clave para superar los desafíos y asegurar un producto funcional y de calidad.
+
 
