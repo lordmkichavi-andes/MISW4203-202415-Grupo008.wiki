@@ -52,6 +52,9 @@
 
 - [**Documento de perfilamiento**](https://uniandes-my.sharepoint.com/:w:/g/personal/af_renteria2_uniandes_edu_co/EXAcA-rq3wVMpySwDuvIvOwBnud97PRuevPSJ_B_5h7HgA)
 
+- [**Documento de perfilamiento - PDF**](https://drive.google.com/file/d/1U_VpEsr_J-PPOfsss708naoQ2Diima2q/view?usp=sharing)
+
+
 ## 🧪 **Estrategia de Pruebas**  
 [**Estrategia de Pruebas y Análisis de Capacidad - Versión 2.0**](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_blancor1_uniandes_edu_co/EYY2GxAbR4BEu-TGpSf99roBDyhWUjAOQ6WoP0x7-HMVlA?e=sx887p)
 
