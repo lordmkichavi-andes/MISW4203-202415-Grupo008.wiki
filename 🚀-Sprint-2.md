@@ -55,7 +55,7 @@
 ## 🧪 **Estrategia de Pruebas**  
 [**Estrategia de Pruebas y Análisis de Capacidad - Versión 2.0**](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_blancor1_uniandes_edu_co/EYY2GxAbR4BEu-TGpSf99roBDyhWUjAOQ6WoP0x7-HMVlA?e=sx887p)
 
-[**Inventario de Casos de Prueba - Versión 2.0**](https://uniandes-my.sharepoint.com/:x:/g/personal/jm_blancor1_uniandes_edu_co/EfiGjKuIJiZElQny020ucnEB3yRr64baafLs7CYVZFSqWQ?e=7AKea5)
+[**Inventario de Casos de Prueba - Versión 2.0**](https://uniandes-my.sharepoint.com/:w:/g/personal/af_renteria2_uniandes_edu_co/EXAcA-rq3wVMpySwDuvIvOwBnud97PRuevPSJ_B_5h7HgA?e=YRz4M2)
 
 # **⚡ Micro-Optimizaciones en el Proyecto Vinilos**
 
