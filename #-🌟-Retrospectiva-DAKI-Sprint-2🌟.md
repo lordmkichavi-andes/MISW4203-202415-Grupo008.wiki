@@ -100,20 +100,21 @@
 
 ---
 
+
 ## 🎯 Reflexión Colectiva
-En la reflexión se identificaron áreas clave para mejorar el trabajo en equipo y se establecieron los siguientes temas y acciones:
+En la reflexión colectiva se identificaron áreas clave para fortalecer el trabajo en equipo:
 
 1. **Gestión del Tiempo**  
-   - Evitar la postergación de tareas y dedicar el tiempo necesario al proyecto.
+   - Dedicar tiempo adecuado a las tareas y evitar postergaciones.
 
 2. **Comunicación y Enfoque**  
-   - Fomentar la comunicación continua y enfocar las reuniones en avances concretos.
+   - Fomentar comunicación continua y mantener reuniones productivas.
 
 3. **Distribución de Tareas**  
-   - Continuar asignando tareas según las fortalezas y preferencias individuales para optimizar el rendimiento.
+   - Asignar tareas según fortalezas individuales para optimizar resultados.
 
 4. **Seguimiento y Nuevas Ideas**  
-   - Implementar un sistema de seguimiento estructurado y explorar nuevas ideas de coordinación.
+   - Implementar un sistema de seguimiento estructurado y explorar nuevas formas de coordinación.
 
 ---
 
@@ -122,6 +123,11 @@ En la reflexión se identificaron áreas clave para mejorar el trabajo en equipo
 | **Acción**                                | **Responsable**           | **Fecha de inicio** | **Fecha límite** | **Estatus** |
 |-------------------------------------------|---------------------------|----------------------|-------------------|-------------|
 | Establecer sistema de seguimiento semanal | Joyce                     | Inmediato            | Permanente        | Pendiente   |
-| Fortalecer comunicación continua          | Andres                    | Inmediato            | Permanente        | Activo      |
+| Fortalecer comunicación continua          | Andrés                    | Inmediato            | Permanente        | Activo      |
 | Mejorar la distribución de tareas         | Margarita                 | Inmediato            | Permanente        | Activo      |
 | Probar nuevas ideas de coordinación       | Javier                    | Inmediato            | Revisión semanal  | En progreso |
+
+
+
+
+
