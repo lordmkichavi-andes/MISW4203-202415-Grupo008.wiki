@@ -40,9 +40,13 @@
 
 ## 📅 **Fechas Importantes**
 
-- **Inicio del Sprint**: 3-11-2024
-- **Revisión del Sprint**: 15-11-2024
-- **Fin del Sprint**: 16-11-2024
+- **Inicio del Sprint**: 18-11-2024
+- **Revisión del Sprint**: 23-11-2024
+- **Fin del Sprint**: 30-11-2024
+
+## 🤖 **Revisión de sprint**
+
+- [**APK Sprint 3 - Semana 7 - v1.1.1**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/blob/main/app/apks/app-1.1.1.apk)
 
 ## 🧪 **Estrategia de Pruebas**  
 [**Estrategia de Pruebas y Análisis de Capacidad - Versión 3.0**](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_blancor1_uniandes_edu_co/EYY2GxAbR4BEu-TGpSf99roBDyhWUjAOQ6WoP0x7-HMVlA?e=sx887p)
