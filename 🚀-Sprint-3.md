@@ -64,3 +64,15 @@ El proyecto **Vinilos** implementa diversas micro-optimizaciones en su código p
 ## **🚀 Manejo Reactivo del Estado**
 - Se emplean **`StateFlow`** y **`collectAsStateWithLifecycle`** en clases relacionadas con la UI para observar y manejar los estados de forma reactiva, como en los `ViewModel` y adicional en la pantalla `CollectorListScreen`.
 
+---
+
+## **📉 Consumo de Memoria**
+- Uso de **`remember`** en composables para evitar recomposiciones innecesarias y preservar el estado local.
+- Centralización de estilos y configuraciones visuales utilizando **`MaterialTheme`**, lo que reduce redundancias y facilita la personalización de componentes.
+
+---
+
+## **🛠️ Accesibilidad**
+- **Mejora del contraste de colores** siguiendo las pautas de accesibilidad WCAG (Web Content Accessibility Guidelines), asegurando que los textos y elementos gráficos sean legibles en diferentes condiciones de iluminación.
+- **Orden lógico** en la navegación por botones, asegurando que los usuarios puedan navegar fácilmente con lectores de pantalla.
+- **Etiquetas descriptivas** en imágenes, íconos y botones mediante el uso de `contentDescription` y `testTag` para facilitar la comprensión y las pruebas automatizadas.
