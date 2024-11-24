@@ -59,4 +59,3 @@ El proyecto **Vinilos** implementa diversas micro-optimizaciones en su código p
 ## **📑 Lazy Loading en Listas**
 - Componentes como **LazyColumn** son utilizados en las pantallas `CollectorsListScreen` y `CollectorDetailScreen` para cargar elementos de forma diferida, minimizando el uso de memoria y mejorando el rendimiento.
 
-[🌟 Retrospectiva DAKI Sprint 2 🌟](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/wiki/%23-%F0%9F%8C%9F-Retrospectiva-DAKI-Sprint-2%F0%9F%8C%9F)
