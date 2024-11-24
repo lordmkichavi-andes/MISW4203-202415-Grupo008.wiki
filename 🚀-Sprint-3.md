@@ -2,7 +2,7 @@
 
 | **ID**  | **Descripción** | **Puntos de Historia** |
 |:-------:|:----------------|:----------------------:|
-| [**HU03**](HU03-‐-Consultar-listado-de-coleccionistas) | Consultar listado de coleccionistas | 3 |
+| [**HU05**](HU05-‐-Consultar-el-listado-de-Coleccionistas) | Consultar listado de coleccionistas | 3 |
 | [**HU06**](HU06-‐-Consultar-la-información-detallada-del-coleccionista) | Consultar la información detallada del Coleccionista | 3 |
 | [**HU08**](HU08-‐-Asociar-tracks-con-un-álbum) | Asociar tracks con un álbum | 5 |
 
@@ -32,8 +32,8 @@
 
 ## 👥 **Asignación de Historias**
 
-- **HU03**: Andres Renteria
-- **HU06**: Joyce Blanco
+- **HU05**: Andres Renteria
+- **HU06**: Margarita Villafañe
 - **HU08**: Javier Fajardo
 
 ---
