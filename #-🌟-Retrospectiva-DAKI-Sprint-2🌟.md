@@ -21,11 +21,11 @@
 
 #### 🛑 D - Dejar de Hacer
 - **Descripción de las prácticas, actitudes o procesos que deberíamos dejar:**  
-  - No dar un mayor contexto de la mejoras implementadas en la aplicación.
+  - No documentar los PR, mis compañeros no veían lo que estaba desarrollando, porque el PR no tenía suficiente informaciópn.
 
 #### 📈 A - Aumentar
 - **Descripción de las acciones a aumentar en frecuencia o intensidad:**  
-   - Fomentar la retroalimentación continua de las mejores implementadas en la aplicación.  
+   - Calidad de las pruebas realizadas.  
 
 #### ✅ K - Continuar
 - **Descripción de las acciones y prácticas que debemos seguir haciendo:**  
@@ -33,8 +33,8 @@
   
 
 #### 🚀 I - Iniciar
-  - TODO: _Propuestas de acciones nuevas o ideas para implementar._  
   - Seguimiento continuo de las tareas asignadas a los miembros del equipo.
+  - Dar retroalimentación más detallada a la hora de revisar PR's
 
 ---
 
