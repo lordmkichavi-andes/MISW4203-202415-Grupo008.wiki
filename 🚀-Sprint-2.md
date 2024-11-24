@@ -71,16 +71,5 @@ El proyecto **Vinilos** implementa diversas micro-optimizaciones en su código p
 
 ---
 
-## **⏳ Uso de Corutinas**
-- Las llamadas a la API desde clases como `AlbumRepository` y `ArtistRepository` utilizan **corutinas** de Kotlin para realizar operaciones asincrónicas.
-- Los métodos como `loadAlbums()` y `loadArtists()` dentro de los `ViewModel` están suspendidos, garantizando el manejo no bloqueante de datos.
-
----
-
-## **💾 Estrategias de Caché**
-- Se implementan estrategias de caché en clases como `AlbumProviderAPI` y `ArtistProviderAPI`, almacenando datos temporalmente para reducir la dependencia de llamadas repetitivas a la API.
-
----
-
 ## **📑 Lazy Loading en Listas**
 - Componentes como **LazyColumn** son utilizados en las pantallas `ArtistListScreen` y `GetAlbumesScreen` para cargar elementos de forma diferida, minimizando el uso de memoria y mejorando el rendimiento.
