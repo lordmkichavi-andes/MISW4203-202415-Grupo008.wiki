@@ -42,23 +42,19 @@
 
 #### 🛑 D - Dejar de Hacer
 - **Alternativa:**  
-  - Evitar asumir tareas adicionales cuando ya existen prioridades establecidas para reducir la carga de trabajo innecesaria.
-  - No iniciar nuevas tareas sin cerrar o actualizar las actuales para evitar acumulación y retrasos.
+  - Postergar tareas asignadas.
 
 #### 📈 A - Aumentar
 - **Alternativa:**  
-  - Fomentar la consulta y retroalimentación en documentos importantes, como especificaciones técnicas, antes de implementarlos, asegurando que todos los involucrados estén alineados.
-  - Incrementar la comunicación con los equipos de soporte o cliente para validar que los cambios documentados cumplen con sus expectativas.
+  - Levantar la mano cuando sea necesaria.
 
 #### ✅ K - Continuar
 - **Alternativa:**  
-  - Mantener la organización y priorización semanal de tareas que ayudan a manejar el flujo de trabajo y los tiempos de entrega.
-  - Seguir apoyando el trabajo colaborativo en documentación para que todos los miembros estén informados de los cambios y mejoras.
+  - Seguir el trabajo colaborativo para el cumplimiento de tareas.
 
 #### 🚀 I - Iniciar
 - **Alternativa:**  
-  - Probar la creación de una plantilla estandarizada de documentación para agilizar los registros de cambios y aumentar la claridad en los informes de cada sprint.
-  - Implementar una revisión rápida de los documentos clave antes del cierre del sprint para asegurar que la documentación esté completa y alineada con las entregas.
+  - Seguimiento cada cierto tiempo de periodicidad para visualizar el trabajo constante.
 
 ---
 
