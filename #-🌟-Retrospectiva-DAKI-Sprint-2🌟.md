@@ -82,25 +82,21 @@
 
 ### **Javier Fajardo**
 
-#### 🛑 D - Dejar de Hacer
-- **Alternativa:**  
-  - Evitar el uso excesivo de comunicaciones informales para decisiones importantes, en lugar de esto, documentar formalmente los acuerdos.
-  - No sobrecargar el tiempo personal en el proyecto, balanceando tareas para mantener la motivación y evitar el agotamiento.
+#### 🛑 Dejar de Hacer
+- Evitar decisiones importantes por vías informales; documentar acuerdos.
+- Balancear el tiempo personal y las tareas para prevenir agotamiento.
 
-#### 📈 A - Aumentar
-- **Alternativa:**  
-  - Crear un espacio regular para retroalimentación inmediata en reuniones breves, que permita ajustar el rumbo de manera ágil.
-  - Aumentar el enfoque en la documentación de tareas para que el estado de cada desarrollo esté siempre accesible para el equipo y las partes interesadas.
+#### 📈 Aumentar
+- Establecer espacios regulares para retroalimentación rápida.
+- Documentar mejor las tareas para mayor claridad y acceso del equipo.
 
-#### ✅ K - Continuar
-- **Alternativa:**  
-  - Seguir fomentando reuniones que se centren en el avance de tareas claves, reforzando la puntualidad y el enfoque en cada sesión.
-  - Mantener la práctica de resolver dudas en equipo, promoviendo un ambiente de apoyo y colaboración.
+#### ✅ Continuar
+- Mantener reuniones enfocadas en avances clave.
+- Promover el trabajo en equipo y la resolución colaborativa de dudas.
 
-#### 🚀 I - Iniciar
-- **Alternativa:**  
-  - Explorar el uso de herramientas o formatos para definir objetivos específicos en cada reunión y facilitar el seguimiento de cada tema tratado.
-  - Implementar un sistema de “check-in” al inicio de la semana para alinear objetivos y prioridades, asegurando que cada miembro esté enfocado en las tareas más importantes.
+#### 🚀 Iniciar
+- Implementar un “check-in” semanal para alinear objetivos.
+- Explorar herramientas para definir y hacer seguimiento a los objetivos.
 
 ---
 
