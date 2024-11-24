@@ -59,3 +59,8 @@ El proyecto **Vinilos** implementa diversas micro-optimizaciones en su código p
 ## **📑 Lazy Loading en Listas**
 - Componentes como **LazyColumn** son utilizados en las pantallas `CollectorsListScreen` y `CollectorDetailScreen` para cargar elementos de forma diferida, minimizando el uso de memoria y mejorando el rendimiento.
 
+---
+
+## **🚀 Manejo Reactivo del Estado**
+- Se emplean **`StateFlow`** y **`collectAsStateWithLifecycle`** en clases relacionadas con la UI para observar y manejar los estados de forma reactiva, como en los `ViewModel` y adicional en la pantalla `CollectorListScreen`.
+
