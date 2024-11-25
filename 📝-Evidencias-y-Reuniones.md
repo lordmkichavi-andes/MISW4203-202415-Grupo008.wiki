@@ -250,23 +250,41 @@ Durante la reunión, se discutieron los siguientes puntos:
 - **Fecha**: Lunes 18 de noviembre
 - **Participantes**: Joyce Blanco, Margarita Villafañe, Andrés Rentería, Javier Fajardo
 
+---
+
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- 
-- 
+1. **Revisión de avances**: 
+   - Se discutieron las tareas completadas durante la semana anterior y se identificaron los desafíos encontrados.
+   - Se acordó priorizar las funcionalidades críticas para el cierre de la iteración actual.
+2. **Distribución de tareas**:
+   - Andrés se encargará de finalizar la historia de usuario relacionada con el listado de coleccionistas.
+   - Javier se enfocará en la funcionalidad de adición de tracks a un álbum.
+   - Margarita se ocupará de los detalles de la funcionalidad del perfil del coleccionista.
+   - Joyce trabajará en la documentación de la estrategia de pruebas y la realización de pruebas de reconocimiento.
+3. **Próximos pasos**:
+   - Se estableció un plazo intermedio para la revisión de los avances el jueves 21 de noviembre.
+   - Se definieron métricas para medir el desempeño del sistema en pruebas de reconocimiento.
 
 ---
 
 ### **Bitácora de Avances**
 
 - **Fecha**: [18 de noviembre - 24 de noviembre]
-  - **Joyce Blanco**: 
-  - **Margarita Villafañe**: 
-  - **Andrés Rentería**: 
-  - **Javier Fajardo**: 
-
----
+  - **Joyce Blanco**:
+    - Documentó la estrategia de pruebas, detallando casos de uso y criterios de aceptación.
+    - Realizó pruebas de reconocimiento con herramientas de automatización, verificando accesibilidad y usabilidad.
+  - **Margarita Villafañe**:
+    - Implementó los detalles de la funcionalidad del perfil del coleccionista.
+    - Aseguró que la interfaz cumpla con los lineamientos de accesibilidad.
+  - **Andrés Rentería**:
+    - Finalizó la historia de usuario del listado de coleccionistas.
+    - Validó el correcto funcionamiento de la funcionalidad en pruebas unitarias.
+  - **Javier Fajardo**:
+    - Implementó la funcionalidad para la adición de tracks a un álbum.
+    - Realizó pruebas funcionales para garantizar la correcta integración con la base de datos.
+----
 
 ## 🗓 **Semana 8 (25 de noviembre - 1 de diciembre)**
 
