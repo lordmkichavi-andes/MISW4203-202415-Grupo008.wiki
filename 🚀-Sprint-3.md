@@ -10,10 +10,10 @@
 
 ## 🛠 **Tareas Principales**
 
-- **HU03**: 
-  - Crear la interfaz para listar artistas disponibles.
-  - Consumir la API para obtener el listado de artistas.
-  - Implementar la funcionalidad de búsqueda o filtrado de artistas.
+- **HU05**: 
+  - Crear la interfaz para listar coleccionistas disponibles.
+  - Consumir la API para obtener el listado de coleccionistas.
+  - Implementar la funcionalidad de búsqueda o filtrado de coleccionistas.
   - Manejar errores de carga de datos y mostrar un mensaje al usuario.
 
 - **HU06**: 
