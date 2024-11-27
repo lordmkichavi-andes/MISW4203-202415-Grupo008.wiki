@@ -48,6 +48,7 @@
 
 - [**APK Sprint 3 - Semana 7 - v3.0.1**](https://github.com/lordmkichavi-andes/MISW4203-202415-Grupo008/blob/3.0.0/app/apks/app-3.0.1.apk)
 - [**Documento de perfilamiento**](https://uniandes-my.sharepoint.com/:w:/g/personal/af_renteria2_uniandes_edu_co/EZSccGY7rwVJiOWwETMSEfcBxVWZwK7k_v_JOONmpohuCA?e=sXrKUP)
+- [**Documento de perfilamiento - PDF**](https://drive.google.com/file/d/1c-9Mc5XC788IvdUdLNzS23zzY4Cj2Cev/view?usp=sharing)
 
 ## 🧪 **Estrategia de Pruebas**  
 [**Estrategia de Pruebas y Análisis de Capacidad - Versión 3.0**](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_blancor1_uniandes_edu_co/EYY2GxAbR4BEu-TGpSf99roBDyhWUjAOQ6WoP0x7-HMVlA?e=sx887p)
