@@ -87,3 +87,20 @@ El proyecto **Vinilos** implementa diversas micro-optimizaciones en su código p
 ## 💭 **Reflexión del Sprint 2**
 
 Durante la semana 5, el equipo mostró una gran coordinación y compromiso, logrando completar todas las historias de usuario asignadas con calidad y dentro del tiempo estimado. La colaboración activa y las revisiones constantes permitieron resolver bloqueos rápidamente, mientras que la estrategia de pruebas ayudó a garantizar entregables más robustos. Este esfuerzo conjunto reafirma la capacidad del equipo para enfrentar retos y cumplir objetivos. 🚀
+
+
+## 📉 **Burndown Chart de la Iteración 2**
+
+La gráfica muestra el progreso del sprint, comparando las horas restantes reales con una línea de referencia de velocidad ideal. El objetivo es visualizar cómo se completaron las tareas a lo largo del sprint y comparar el avance real con el esperado para asegurar un ritmo constante.
+
+![Burndown Chart de la Iteración 2](https://github.com/user-attachments/assets/0fc1149f-9ab5-456d-a2d0-ec0edd7aa4f2)
+
+🔵 **Horas Restantes**: Representan las horas de trabajo pendientes después de cada tarea.
+
+🟢 **Línea de Referencia Ideal**: Indica cómo deberían reducirse las horas restantes para completar el sprint de manera uniforme.
+
+⚠️ **Línea de Completado**: Marca el punto en el que todas las horas deberían haber sido agotadas.
+
+
+
+
