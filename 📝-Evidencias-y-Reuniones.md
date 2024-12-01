@@ -293,21 +293,36 @@ Durante la reunión, se discutieron los siguientes puntos:
 - **Fecha**: Lunes 25 de noviembre
 - **Participantes**: Joyce Blanco, Margarita Villafañe, Andrés Rentería, Javier Fajardo
 
+---
+
 ### **Acta de la Reunión**
 
 **Resumen de la reunión**:
-- 
-- 
+1. **Tareas prioritarias**:
+   - Completar la documentación general del proyecto, enfocándose en:
+     - Estrategias de pruebas realizadas.
+     - Completar documento de perfilamiento.
+   - Resolver los errores reportados.
+2. **Asignación de responsabilidades**:
+   - Joyce liderará la documentación de la estrategia de pruebas y un informe consolidado de los resultados.
+   - Margarita corregirá los errores que sean reportados y completará la wiki.
+   - Andrés revisará y solucionará problemas en la creación de álbumes, además de completar el documento de perfilamiento.
+   - Javier corregirá los errores que sean reportados y completará la wiki.
+3. **Seguimiento**:
+   - Se estableció un plazo intermedio para revisión de avances el jueves 28 de noviembre.
 
 ---
 
 ### **Bitácora de Avances**
 
 - **Fecha**: [25 de noviembre - 1 de diciembre]
-  - **Joyce Blanco**: 
-  - **Margarita Villafañe**: 
-  - **Andrés Rentería**: 
-  - **Javier Fajardo**: 
-
----
-
+  - **Joyce Blanco**:
+    - Finalizó en la documentación de la estrategia de pruebas.
+    - Consolidó resultados de pruebas de accesibilidad y rendimiento, identificando puntos de mejora.
+  - **Margarita Villafañe**:
+    - Completó la Wiki de reuniones e información de buenas prácticas.
+  - **Andrés Rentería**:
+    - Solucionó un bug reportado en la funcionalidad de creación de álbumes.
+    - Completó la documentación del documento de perfilamiento, detallando los resultados obtenidos y las mejoras implementadas.
+  - **Javier Fajardo**:
+    - Detectó las buenas prácticas aplicadas y las reportó para ser documentadas.
